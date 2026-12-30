@@ -15,6 +15,6 @@ en = “Croquis on model”
 pt = “Croquis no modelo”
 
 [summary]
-es = “Croquis sobre modelo - Conecta la geometría espacial con el estilo y la comunicación visual. Shift+S.”
-en = “Croquis on model - It bridges spatial geometry with style and visual communication. Shift+S.”
-pt = “Croqui no modelo - conecta a geometria espacial ao estilo e à comunicação visual. Shift+S.”
+es = “Croquis sobre modelo - Conecta la geometría espacial con el estilo y la comunicación visual.”
+en = “Croquis on model - It bridges spatial geometry with style and visual communication.”
+pt = “Croqui no modelo - conecta a geometria espacial ao estilo e à comunicação visual.”
