@@ -1,0 +1,21 @@
+id = "realistic_wall"
+version = "5.4"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_realistic_wall.py"
+sha256 = "44a8fc4c92a6dad6d278ec44dfb5b3b5167752d85df18834f4a746628bad83f9"
+ingetrazo = "0.5.11"
+tags = ["architecture"]
+screenshot = "realistic_wall.webp"
+
+[name]
+es = "Muro realista 3D (requiere Blender)"
+en = "3D Realistic Wall (needs Blender)"
+pt = "Parede realista 3D (requer Blender)"
+
+[summary]
+es = "Talla una cara real de piedra o ladrillo en tus muros a partir de una foto, lista para imprimir. La talla se hace en Blender, que debe estar instalado. «Get wall pictures online» descarga texturas gratis de Poly Haven."
+en = "Carve a real stone or brick face into your walls from a wall picture, ready to print. The carving is done in Blender, which must be installed. 'Get wall pictures online' downloads free textures from Poly Haven."
+pt = "Esculpe uma face real de pedra ou tijolo nas tuas paredes a partir de uma imagem, pronta a imprimir. É feita no Blender, que tem de estar instalado. «Get wall pictures online» descarrega texturas grátis do Poly Haven."

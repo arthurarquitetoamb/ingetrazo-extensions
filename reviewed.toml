@@ -52,3 +52,8 @@ date = 2026-10-05
 sha256 = "79734433a8e79d3956db27047e81981c57a5519f0876b36101ad15db3976739e"
 by = "tuxiasumari"
 date = 2026-11-12
+
+[historial_camara]
+sha256 = "0d56bb4aae04a1eb7c2a38b4a6ac8747eb99db76f37ee0d351807b699f6487bd"
+by = "tuxiasumari"
+date = 2026-12-02

@@ -1,0 +1,21 @@
+id = "ed3d_farm_industrial"
+version = "1.5"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_farm_industrial.py"
+sha256 = "9aa11ba9f7a80dfb44b26e149ed26265a901e4b4cd1b7223658c1b4a1740ae2b"
+ingetrazo = "0.5.11"
+tags = ["architecture", "fabrication"]
+screenshot = "ed3d_farm_industrial.webp"
+
+[name]
+es = "Granjas e industria 3D"
+en = "3D Farm & Industrial"
+pt = "Quintas e indústria 3D"
+
+[summary]
+es = "Graneros holandeses, cobertizos, naves Nissen, tejados en diente de sierra y naves industriales, con rejillas y ventanas transparentes, puertas sueltas y cada pieza plana para imprimir."
+en = "Dutch barns, cart sheds, lean-tos, Nissen huts, north-light sheds and factory units, with see-through louvres and windows, separate doors and every piece flat for printing."
+pt = "Celeiros holandeses, alpendres, cabanas Nissen, telhados em dente de serra e pavilhões industriais, com grelhas e janelas transparentes, portas soltas e cada peça plana para imprimir."

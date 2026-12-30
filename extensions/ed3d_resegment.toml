@@ -1,0 +1,21 @@
+id = "ed3d_resegment"
+version = "1.1"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_resegment.py"
+sha256 = "7e8eed3b938622e1b57eff2f481b34522c3f80011afe7492945100bbb5f15796"
+ingetrazo = "0.5.11"
+tags = ["drawing"]
+screenshot = "ed3d_resegment.webp"
+
+[name]
+es = "Resegmentar 3D"
+en = "3D Resegment"
+pt = "Ressegmentar 3D"
+
+[summary]
+es = "Cambia el número de lados de cilindros y arcos ya hechos, para círculos más redondos, con Deshacer."
+en = "Change the number of sides on cylinders and arcs after they are made, for rounder circles, with Undo."
+pt = "Altera o número de lados de cilindros e arcos já feitos, para círculos mais redondos, com Desfazer."

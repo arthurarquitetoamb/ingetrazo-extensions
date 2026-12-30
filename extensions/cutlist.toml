@@ -1,12 +1,12 @@
 id = "cutlist"
-version = "0.2.5"
+version = "0.2.8"
 author = "Ronaldo Alves"
 author_url = "https://github.com/ronaldogalves"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/ronaldogalves/cutlist-ingetrazo"
-download = "https://github.com/ronaldogalves/cutlist-ingetrazo/releases/download/v0.2.5/cutlist-0.2.5.zip"
-sha256 = "f47e7d6854a9ebcb92ae38da93cb57bff15831c963c514d8a706cb3a86495013"
-ingetrazo = "0.6.3.2"
+download = "https://github.com/ronaldogalves/cutlist-ingetrazo/releases/download/v0.2.8/cutlist-0.2.8.zip"
+sha256 = "0387f478832a446e9a107db6d3020119d9c00c938503f31cf33f5ae4ff51f9dd"
+ingetrazo = "0.6.4.2"
 tags = ["fabrication", "import-export"]
 screenshot = "cutlist.png"
 

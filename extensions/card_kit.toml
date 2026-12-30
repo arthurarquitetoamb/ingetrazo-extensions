@@ -1,0 +1,21 @@
+id = "card_kit"
+version = "1.1"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_card_kit.py"
+sha256 = "cb417799a900a749e3b0b9f2d7525db14365f067ff0b6751268538423ce13ed4"
+ingetrazo = "0.5.11"
+tags = ["architecture"]
+screenshot = "card_kit.webp"
+
+[name]
+es = "Kit de cartulina 3D"
+en = "3D Card Kit"
+pt = "Kit de cartão 3D"
+
+[summary]
+es = "Convierte un edificio 3D en un kit de cartulina para imprimir en papel: cada pared, faldón y chimenea desplegados con pestañas de pegado, a cualquier escala."
+en = "Turn a 3D building into a card kit you print on paper: every wall, roof slope and chimney laid out flat with glue tabs, at any scale."
+pt = "Transforma um edifício 3D num kit de cartão para imprimir em papel: cada parede, água do telhado e chaminé planificadas com abas de colagem, em qualquer escala."

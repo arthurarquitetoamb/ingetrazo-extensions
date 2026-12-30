@@ -1,0 +1,21 @@
+id = "historial_camara"
+version = "1.0.0"
+author = "radalvarez"
+author_url = "https://github.com/radalvarez"
+license = "MIT"
+repository = "https://github.com/radalvarez/ingetrazo-historial-camara"
+download = "https://raw.githubusercontent.com/radalvarez/ingetrazo-historial-camara/7713da95235f2bdc0b7eb7a3cdeed9c658b5bfa4/historial_camara.py"
+sha256 = "0d56bb4aae04a1eb7c2a38b4a6ac8747eb99db76f37ee0d351807b699f6487bd"
+
+ingetrazo = "0.5.8"
+tags = ["productivity"]
+
+[name]
+es = "Historial de Cámara"
+en = "Camera History"
+pt = "Histórico da Câmera"
+
+[summary]
+es = "Guarda el historial de posiciones de cámara para navegar atrás y adelante con barra de herramientas y atajos (Alt+Izquierda / Alt+Derecha)."
+en = "Saves camera position history to navigate backward and forward using a toolbar and shortcuts (Alt+Left / Alt+Right)."
+pt = "Salva o histórico de posições da câmera para navegar para trás e para frente com barra de ferramentas e atalhos (Alt+Esquerda / Alt+Direita)."

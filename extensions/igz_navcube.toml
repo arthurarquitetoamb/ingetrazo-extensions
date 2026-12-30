@@ -1,0 +1,24 @@
+id = "igz_navcube"
+version = "1.1.1"
+author = "Ezequiel M. Rezende"
+author_url = "https://github.com/em-rezende"
+
+license = "GPL-3.0-or-later"
+repository = "https://github.com/em-rezende/Ingetrazo-igz-navcube"
+
+download = "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.1.1/igz_navcube-v1.1.1.zip"
+sha256 = "0806565a7b92070782e5f41983126910f7979708525854de9293ed032b0a5fd2"
+
+ingetrazo = "0.6.6"
+tags = ["drawing", "productivity"]
+screenshot = "igz_navcube.png"
+
+[name]
+es = "NavCube · Cubo de navegación"
+en = "NavCube · Navigation cube"
+pt = "NavCube · Cubo de navegação"
+
+[summary]
+es = "Cubo de navegación 3D interactivo: pulsa caras, aristas o esquinas para encuadrar vistas, arrastra la brújula para girar en Z, flechas de órbita, inicio, perspectiva/paralela, estilos visuales y ajustes en vivo."
+en = "Interactive CAD-style navigation cube: click faces, edges or corners to snap views, drag the compass to yaw, orbit arrows, Home, perspective/parallel, visual styles and live settings."
+pt = "Cubo de navegação 3D interativo: clique em faces, arestas ou vértices para enquadrar vistas, arraste a bússola para girar em Z, setas de órbita, início, perspectiva/paralela, estilos visuais e ajustes ao vivo."

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-26T22:21Z",
+ "generated": "2026-12-29T21:02Z",
  "tags": [
   "analysis",
   "architecture",
@@ -8,8 +8,10 @@
   "drawing",
   "education",
   "fabrication",
+  "gaming",
   "import-export",
   "other",
+  "physics",
   "productivity",
   "rendering",
   "structures",
@@ -46,6 +48,33 @@
    "updated_at": "2026-10-02T21:47Z",
    "screenshot_sha": "0088b4b26312705c",
    "thumb": "vertex_editor.webp"
+  },
+  {
+   "id": "historial_camara",
+   "version": "1.0.0",
+   "author": "radalvarez",
+   "author_url": "https://github.com/radalvarez",
+   "license": "MIT",
+   "repository": "https://github.com/radalvarez/ingetrazo-historial-camara",
+   "download": "https://raw.githubusercontent.com/radalvarez/ingetrazo-historial-camara/7713da95235f2bdc0b7eb7a3cdeed9c658b5bfa4/historial_camara.py",
+   "sha256": "0d56bb4aae04a1eb7c2a38b4a6ac8747eb99db76f37ee0d351807b699f6487bd",
+   "ingetrazo": "0.5.8",
+   "tags": [
+    "productivity"
+   ],
+   "name": {
+    "es": "Historial de Cámara",
+    "en": "Camera History",
+    "pt": "Histórico da Câmera"
+   },
+   "summary": {
+    "es": "Guarda el historial de posiciones de cámara para navegar atrás y adelante con barra de herramientas y atajos (Alt+Izquierda / Alt+Derecha).",
+    "en": "Saves camera position history to navigate backward and forward using a toolbar and shortcuts (Alt+Left / Alt+Right).",
+    "pt": "Salva o histórico de posições da câmera para navegar para trás e para frente com barra de ferramentas e atalhos (Alt+Esquerda / Alt+Direita)."
+   },
+   "reviewed": true,
+   "added_at": "2026-12-02T11:51Z",
+   "updated_at": "2026-12-02T11:51Z"
   },
   {
    "id": "ingetrazo_bevel",
@@ -166,6 +195,43 @@
    "thumb": "ingetrazo_taper.webp"
   },
   {
+   "id": "portico_nave",
+   "version": "1.9",
+   "author": "Donas-Engineers",
+   "author_url": "https://github.com/donasingenieros-stack",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/donasingenieros-stack/ingetrazo-portico-nave",
+   "download": "https://raw.githubusercontent.com/donasingenieros-stack/ingetrazo-portico-nave/5b159e4dc87d8bdeb46a68859a0bd4f5f1830dc4/portico_nave.py",
+   "sha256": "41a7cc2fdae74107fcf1f89d3c0b86ea21b431914496bfc4ce581ed2d1174bda",
+   "ingetrazo": "0.6.2.1",
+   "tags": [
+    "structures",
+    "bim",
+    "architecture"
+   ],
+   "screenshot": "portico_nave.webp",
+   "name": {
+    "es": "Acero: nave de pórticos",
+    "en": "Steel: portal-frame shed",
+    "pt": "Aço: galpão de pórticos"
+   },
+   "summary": {
+    "es": "Nave de pórticos metálicos a dos aguas, paramétrica y editable: perfiles IPE/HEA/HEB, cruces de San Andrés, fachadas de paneles, correas, canalón y puente grúa, con clases BIM y medición de acero.",
+    "en": "Parametric, editable gable portal-frame steel shed: IPE/HEA/HEB sections, cross bracing, panel walls, purlins, gutter and crane runway, with BIM classes and a steel take-off.",
+    "pt": "Galpão de pórticos metálicos de duas águas, paramétrico e editável: perfis IPE/HEA/HEB, contraventamento em X, fachadas de painéis, terças, calha e ponte rolante, com classes BIM e quantitativo de aço."
+   },
+   "description": {
+    "es": "Extensiones ▸ Acero: nave de pórticos ▸ Nueva nave… abre un cuadro de parámetros por pestañas: luz, altura de alero en cada fachada (con aleros distintos la cumbrera se desplaza), pendiente, número de pórticos y separación; perfiles IPE, HEA y HEB para pilares y dinteles, con dintel distinto opcional en los pórticos extremos; pilar que sobrepasa el dintel y dintel contra el ala interior del pilar; cartelas de alero y de cumbrera; correas C o Z conformadas, o IPE; canalón en U sobre el dintel; puente grúa opcional con ménsulas y viga carril; cruces de San Andrés en redondo, en cubierta y fachadas laterales; y fachadas de paneles de hormigón en las cuatro fachadas, con altura de fachada y de placa propias, perfil U (UPE o UPN) en las esquinas de los piñones y perfiles intermedios. Avisa de interferencias. Los pórticos y sus piezas son componentes con etiquetas y clase IFC. Los parámetros se guardan en la nave (.igz): Editar nave… la regenera en su sitio en un solo paso de deshacer, y Medición de acero… da los pesos por elemento y los paneles por fachada, copiables a Excel. Interfaz en español e inglés.",
+    "en": "Extensions ▸ Steel: portal-frame shed ▸ New shed… opens a tabbed dialog: span, eaves height on each side (with different eaves the ridge shifts), roof pitch, number of frames and spacing; IPE, HEA and HEB sections for columns and rafters, with an optional different rafter in the end frames; columns rising above the rafter, which butts against the inner column flange; eaves and ridge haunches; cold-formed C or Z purlins, or IPE; U gutter resting on the rafter; optional crane runway with brackets and runway beam; round-bar cross bracing in the roof and side walls; and concrete panel walls on all four sides, each with its own wall and panel height, channel (UPE or UPN) corner posts and intermediate posts on the gables. It warns about clashes. Frames and their parts are components with layers and IFC classes. Parameters live in the shed (.igz): Edit shed… rebuilds it in place as one undo step, and Steel take-off… gives weights per element and panels per wall, ready to paste into Excel. Spanish and English interface.",
+    "pt": "Extensões ▸ Aço: galpão de pórticos ▸ Nova nave… abre um diálogo com abas: vão, altura do beiral em cada fachada (com beirais diferentes a cumeeira se desloca), inclinação, número de pórticos e espaçamento; perfis IPE, HEA e HEB para pilares e vigas, com viga diferente opcional nos pórticos extremos; pilar que ultrapassa a viga e viga contra a aba interna do pilar; mísulas de beiral e de cumeeira; terças C ou Z conformadas, ou IPE; calha em U sobre a viga; ponte rolante opcional com consolos e viga de rolamento; contraventamento em X com barras redondas na cobertura e nas fachadas laterais; e fachadas de painéis de concreto nas quatro fachadas, cada uma com sua altura de fachada e de painel, perfis U (UPE ou UPN) nos cantos das empenas e perfis intermediários. Avisa sobre interferências. Pórticos e peças são componentes com camadas e classes IFC. Os parâmetros ficam na nave (.igz): Editar nave… a regenera no lugar em um só passo de desfazer, e Medición de acero… dá os pesos por elemento e os painéis por fachada, prontos para o Excel. Interface em espanhol e inglês."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-22T23:40Z",
+   "updated_at": "2026-12-01T05:35Z",
+   "screenshot_sha": "2034fba24156184c",
+   "thumb": "portico_nave.webp"
+  },
+  {
    "id": "perspective_matcher",
    "version": "1.5",
    "author": "seghier",
@@ -194,6 +260,36 @@
    "updated_at": "2026-10-08T08:40Z",
    "screenshot_sha": "4f9b02f5c1b67eae",
    "thumb": "perspective_matcher.webp"
+  },
+  {
+   "id": "ed3d_platforms",
+   "version": "1.5",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_platforms.py",
+   "sha256": "405c35cc8a7a84af93b2777e4abf55af1ee6bbefc6e3f0efb76b1ff06310a13e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "fabrication"
+   ],
+   "screenshot": "ed3d_platforms.webp",
+   "name": {
+    "es": "Andenes 3D",
+    "en": "3D Platforms",
+    "pt": "Plataformas 3D"
+   },
+   "summary": {
+    "es": "Andenes listos para imprimir a cualquier escala: ladrillo, piedra, arcos en el frente, madera sobre caballetes, hormigón o moderno con línea amarilla. Laterales o de isla, con rampas, siguiendo rectas y curvas.",
+    "en": "Print-ready station platforms at any scale: brick, stone, arches in the face, timber on trestles, concrete or modern with a yellow line. Side or island, with ramps, following your straights and curves.",
+    "pt": "Plataformas prontas a imprimir em qualquer escala: tijolo, pedra, arcos na frente, madeira sobre cavaletes, betão ou moderna com linha amarela. Laterais ou em ilha, com rampas, seguindo retas e curvas."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-16T16:03Z",
+   "updated_at": "2026-12-16T16:03Z",
+   "screenshot_sha": "b1f6eae36a21d102",
+   "thumb": "ed3d_platforms.webp"
   },
   {
    "id": "analisis_sitio",
@@ -230,13 +326,13 @@
   },
   {
    "id": "archxq_it_lite",
-   "version": "0.14.0",
+   "version": "0.18.1",
    "author": "Orlando Souza · XQ",
    "author_url": "https://github.com/equipexq",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/equipexq/archxq-it-lite",
-   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.14.0/archxq_it_lite-v0.14.0.zip",
-   "sha256": "2e5fd3b40a1d414c721e82174441739310c1d656d071c97b4e1be54ac7bbd268",
+   "download": "https://github.com/equipexq/archxq-it-lite/releases/download/v0.18.1/archxq_it_lite-v0.18.1.zip",
+   "sha256": "47a26dda16031a45b59042ec52830499db37531af4460e9879cc5903ec21a2f0",
    "ingetrazo": "0.5.8",
    "tags": [
     "architecture",
@@ -251,13 +347,13 @@
     "pt": "ArchXQ IT Lite · Arquitetura por fases"
    },
    "summary": {
-    "es": "Proyecto por fases sobre niveles reales: terreno con excavaciones y rellenos en rampa, muros rectos, curvos y muros cortina, y pilares en fila o en malla que se ajustan a las caras de los muros. En inglés, portugués y alemán.",
-    "en": "A project by phases on real levels: the plot with excavations and fills on ramps, straight, curved and curtain walls, and columns in rows or grids that snap to the wall faces. In English, Portuguese and German.",
-    "pt": "Projeto por fases sobre níveis reais: terreno com escavações e aterros em rampa, paredes retas, curvas e cortina de vidro, e pilares em fila ou em malha que se alinham às faces das paredes. Em inglês, português e alemão."
+    "es": "Arquitectura por fases sobre niveles reales: terreno con excavaciones y rellenos, muros rectos, curvos y cortina, pilares en fila o en malla — y 8 000 objetos 3D gratis (muebles e interiores). En inglés, portugués y alemán.",
+    "en": "Architecture by phases on real levels: the plot with digs and fills, straight, curved and curtain walls, columns in rows or grids — and 8,000 free 3D objects (furniture and interiors). In English, Portuguese and German.",
+    "pt": "Arquitetura por fases sobre níveis reais: terreno com escavações e aterros, paredes retas, curvas e cortina de vidro, pilares em fila ou em malha — e 8 000 objetos 3D grátis (móveis e interiores). Em inglês, português e alemão."
    },
    "reviewed": false,
    "added_at": "2026-10-04T22:30Z",
-   "updated_at": "2026-11-22T00:03Z",
+   "updated_at": "2026-12-22T21:55Z",
    "screenshot_sha": "14add5f2868a6a03",
    "thumb": "archxq_it.webp"
   },
@@ -294,13 +390,13 @@
   },
   {
    "id": "scenes_play",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "author": "G. Andreotti",
    "author_url": "https://github.com/joejivaros",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/joejivaros/Plugin",
-   "download": "https://github.com/joejivaros/Plugin/releases/download/scenes_play-v0.2.1/scenes_play-v0.2.1.zip",
-   "sha256": "ea4e52579dc1ccdaf5b3f25ad264cd6fdd3daf457b2b4927f73eb36e7cb81cdb",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/scenes_play-v0.2.2/scenes_play-v0.2.2.zip",
+   "sha256": "75d3dc4c61dca30271923243c8b4f12b77ce64bf1d2840a81122f493aeb08690",
    "ingetrazo": "0.5.8",
    "tags": [
     "rendering",
@@ -320,19 +416,49 @@
    },
    "reviewed": false,
    "added_at": "2026-10-16T19:37Z",
-   "updated_at": "2026-10-16T19:37Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "08393acd8d6316c0",
    "thumb": "scenes_play.webp"
   },
   {
-   "id": "plugins_toolbar",
-   "version": "1.22",
+   "id": "low_relief",
+   "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/6b4a788fd66062ff37f6280a6306285157065d01/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
-   "sha256": "df8f431fdb375df1f4ec213566edd3385f248daa8352ca042205fae66cd4e7cd",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_low_relief.py",
+   "sha256": "4f123ad41f110b2f790709a67c1c675ddc33b463476f52fb1cea0fa65d0e88c3",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "low_relief.webp",
+   "name": {
+    "es": "Bajorrelieve 3D",
+    "en": "3D Low Relief",
+    "pt": "Baixo-relevo 3D"
+   },
+   "summary": {
+    "es": "Corta cualquier edificio en un modelo en bajorrelieve para colocar contra el fondo: conserva la fachada, la trasera o ambas, cada pieza cortada y rellena, lista para imprimir.",
+    "en": "Cut any building into a low relief model to stand against a backscene: keep the front, the back or both, with every part cut and filled solid, ready to print.",
+    "pt": "Corta qualquer edifício num modelo em baixo-relevo para encostar ao cenário de fundo: mantém a frente, as traseiras ou ambas, cada peça cortada e preenchida, pronta a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-09T23:42Z",
+   "screenshot_sha": "adc2652fc5ef1b74",
+   "thumb": "low_relief.webp"
+  },
+  {
+   "id": "plugins_toolbar",
+   "version": "3.88",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/9cb9b1e1ed3d6a1bdd30ea3653908f892dd8e402/plugins/3D_Eddys/ed3d_plugins_toolbar.py",
+   "sha256": "b6a9a7638f8aaa32065e35a1e84912e36c5746521dde90d9ba04362b2983450f",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -350,7 +476,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-23T10:11Z",
+   "updated_at": "2026-12-29T12:59Z",
    "screenshot_sha": "f8ac91d11b01ea0b",
    "thumb": "plugins_toolbar.webp"
   },
@@ -424,39 +550,63 @@
    "thumb": "igz_toolbars.webp"
   },
   {
-   "id": "asset_manager",
-   "version": "0.7.1",
-   "author": "moominot",
-   "author_url": "https://github.com/moominot",
+   "id": "igz_path_sweep",
+   "version": "1.0.0",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
    "license": "GPL-3.0-or-later",
-   "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.7.1/asset_manager-0.7.1.zip",
-   "sha256": "4b65f9fb366c38f39853c8512465f4dfff4667b4c4d0f838ceeebacd43c2485d",
-   "ingetrazo": "0.6.2.1",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-path-sweep",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-path-sweep/releases/download/v1.0.0/igz_path_sweep-v1.0.0.zip",
+   "sha256": "783c3fd922440cd7976eb96975131c1e9d98f2c8641dd7f3deee254f44f0bb3f",
+   "ingetrazo": "0.6.4.2",
    "tags": [
-    "productivity",
     "architecture",
-    "rendering"
+    "drawing"
    ],
-   "screenshot": "asset_manager.webp",
+   "screenshot": "igz_path_sweep.png",
    "name": {
-    "es": "Biblioteca",
-    "en": "Library",
-    "pt": "Biblioteca"
+    "en": "Path Sweep — pipes and ducts along edges",
+    "es": "Barrido por camino — tubos y conductos",
+    "pt": "Varredura por caminho — tubos e dutos"
    },
    "summary": {
-    "es": "Componentes y materiales del dibujo; tu catálogo de modelos, materiales y fondos 360° con filtro por tipo; HDRI, materiales PBR y modelos gratuitos de Poly Haven y ambientCG para guardar en el catálogo; y proxies.",
-    "en": "The drawing's components and materials; your catalog of models, materials and 360° backgrounds with a type filter; free HDRIs, PBR materials and models from Poly Haven and ambientCG to save to it; and proxies.",
-    "pt": "Componentes e materiais do desenho; seu catálogo de modelos, materiais e fundos 360° com filtro por tipo; HDRIs, materiais PBR e modelos gratuitos do Poly Haven e ambientCG para guardar nele; e proxies."
-   },
-   "description": {
-    "en": "A tray tab with three pages. In drawing: every component once, with a preview and a count (dynamic ones marked); select every instance (also from the view's right-click menu), replace them all with another component, edit it, or mark it as a stand-in (translucent, left out of the render); place a copy, or drag it onto the view. My catalog: your models (.igz, .skp, .gltf, .glb; also inside .zip files), material sets downloaded from any site, materials kept with a .pbr.json manifest (Render Studio's .rsmat files are read too) and 360° backgrounds (.hdr, .exr), with a type filter; the drawing's materials are listed beside them. Folders are watched in real time or read again with Update. Insert by double-click or by dragging: a model follows the cursor, a material loads the paint bucket, a background becomes Render Studio's 360° background. Save to catalog keeps a material of the drawing (its image and maps, or a simple picture of a plain colour, with translucency and finish) and, from the online tabs, the downloaded materials, models and HDRIs. A .skp keeps its components and dynamic data with the «Parametric components from .skp» extension. Online, a tab each for 360° backgrounds, materials and models: CC0 assets from Poly Haven and ambientCG; a material loads the paint bucket at its real size with all its maps. Proxies: with «As proxy» a model goes in as a light envelope while the full model is kept in an .igz next to the drawing; right-click: Make proxy, Show original, Show proxy, Open original in a new tab. One undo step each. Requests only reach each site's own servers over https; downloads are checked, cached and reused."
+    "en": "Sweeps constant or tapered circular pipes and polygonal ducts along chains of connected edges: start/end diameters, inner wall, mitered bends, optional group and layer.",
+    "es": "Barre tubos circulares y conductos poligonales, constantes o cónicos, a lo largo de cadenas de aristas conectadas: diámetros de inicio y fin, pared interior, quiebres en inglete, grupo y capa opcionales.",
+    "pt": "Varre tubos circulares e dutos poligonais, constantes ou cônicos, ao longo de cadeias de arestas conectadas: diâmetros de início e fim, parede interna, cantos em meia-esquadria, grupo e camada opcionais."
    },
    "reviewed": false,
-   "added_at": "2026-11-22T00:04Z",
-   "updated_at": "2026-11-24T18:59Z",
-   "screenshot_sha": "ef30067db2127359",
-   "thumb": "asset_manager.webp"
+   "added_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-06T20:31Z",
+   "screenshot_sha": "c19d89ab59fbc096",
+   "thumb": "igz_path_sweep.webp"
+  },
+  {
+   "id": "axis_hinge",
+   "version": "0.1.0",
+   "author": "G. Andreotti",
+   "author_url": "https://github.com/joejivaros",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/joejivaros/Plugin",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/axis_hinge-v0.1.0/axis_hinge-v0.1.0.zip",
+   "sha256": "54117202d9dd138312796fc49bc4bcbd9231858347eb15e8840daaa9d0fd9ad8",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "architecture",
+    "productivity"
+   ],
+   "name": {
+    "en": "Hinge on Axes",
+    "es": "Bisagra sobre los ejes",
+    "pt": "Dobradiça nos eixos"
+   },
+   "summary": {
+    "en": "Hinge a door, lid or drawer on the object's own red, green or blue axis, placed with Change Axes, so a handle no longer moves the pivot off the door's edge.",
+    "es": "Ponga la bisagra de una puerta, tapa o cajón sobre el eje rojo, verde o azul del propio objeto, colocado con Cambiar ejes, para que el tirador ya no aleje el pivote del canto de la puerta.",
+    "pt": "Coloque a dobradiça de uma porta, tampa ou gaveta no eixo vermelho, verde ou azul do próprio objeto, posicionado com Alterar Eixos, para que a maçaneta já não afaste o pivô da borda da porta."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-22T18:51Z",
+   "updated_at": "2026-12-22T18:51Z"
   },
   {
    "id": "blackfox_3d_inspector",
@@ -497,14 +647,14 @@
   },
   {
    "id": "blackfox_cad_exporter",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": "David Mavrov",
    "author_url": "https://github.com/davidsmavrov-debug",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/davidsmavrov-debug/BlackFox-CAD",
-   "download": "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/exporter-v1.0.1/IngeTrazo%20Extensions/3D%20DXF%20Exporter/BlackFox_CAD_Exporter_v1_0_1.py",
-   "sha256": "4e9546424fd5ab6c3bcbe78bcaffd0f1c275657d4b35ee05c616874d9aca005b",
-   "ingetrazo": "0.5.11",
+   "download": "https://raw.githubusercontent.com/davidsmavrov-debug/BlackFox-CAD/exporter-v1.0.2/IngeTrazo%20Extensions/3D%20DXF%20Exporter/BlackFox_CAD_Exporter_v1_0_2.py",
+   "sha256": "27f453e3c244bbd510e4e1f1d08d2dc33aa8401cd93faea4000f87c7d904d948",
+   "ingetrazo": "0.6.3",
    "tags": [
     "import-export",
     "architecture",
@@ -517,14 +667,14 @@
     "pt": "BlackFox CAD Exporter"
    },
    "summary": {
-    "en": "Export 3D geometry from IngeTrazo to DXF or DWG, preserving supported layers, groups, and components. DWG conversion uses a small Rust converter downloaded with your consent.",
-    "es": "Exporta geometría 3D de IngeTrazo a DXF o DWG, conservando capas, grupos y componentes compatibles. El conversor DWG se descarga con tu permiso.",
-    "pt": "Exporta geometria 3D do IngeTrazo para DXF ou DWG, preservando camadas, grupos e componentes compatíveis. O conversor DWG é baixado com sua autorização."
+    "en": "Open and import DXF, DWG and mesh files, and export 3D geometry to DXF or DWG. The native converter downloads with your consent.",
+    "es": "Abre e importa archivos DXF, DWG y de malla, y exporta geometría 3D a DXF o DWG. El conversor nativo se descarga con tu permiso.",
+    "pt": "Abre e importa arquivos DXF, DWG e de malha e exporta geometria 3D para DXF ou DWG. O conversor nativo é baixado com sua autorização."
    },
    "reviewed": false,
    "added_at": "2026-11-01T15:28Z",
-   "updated_at": "2026-11-04T03:45Z",
-   "screenshot_sha": "c5b16f383bf616d1",
+   "updated_at": "2026-11-27T10:21Z",
+   "screenshot_sha": "c6e4f79e9a14278f",
    "thumb": "blackfox_cad_exporter.webp"
   },
   {
@@ -558,6 +708,43 @@
    "updated_at": "2026-11-01T15:28Z",
    "screenshot_sha": "d6c883f2e3c19567",
    "thumb": "blackfox_catenary.webp"
+  },
+  {
+   "id": "blackfox_profile_builder",
+   "version": "1.0.1",
+   "author": "David Mavrov",
+   "author_url": "https://github.com/davidsmavrov-debug",
+   "license": "GPL-3.0-only",
+   "repository": "https://github.com/davidsmavrov-debug/BlackFox-CAD/tree/60e4c7783c5cb6d1f7f2c8b2ee642c24144968d9/IngeTrazo%20Extensions/Profile%20Builder",
+   "download": "https://github.com/davidsmavrov-debug/BlackFox-CAD/releases/download/profile-builder-v1.0.1/BlackFox_Profile_Builder_1.0.1.zip",
+   "sha256": "a5cc64b9e9df77614b5c4a8806084d87bb8e48094e314c52370dd3a3981ed7c4",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "architecture",
+    "structures",
+    "productivity"
+   ],
+   "screenshot": "blackfox_profile_builder.webp",
+   "name": {
+    "en": "BlackFox Profile Builder",
+    "es": "BlackFox Profile Builder",
+    "pt": "BlackFox Profile Builder"
+   },
+   "summary": {
+    "en": "Build profile members and assemblies along paths, manage native IGZ profile libraries, and export quantities.",
+    "es": "Construye perfiles y conjuntos a lo largo de recorridos, gestiona bibliotecas IGZ y exporta mediciones.",
+    "pt": "Crie perfis e conjuntos ao longo de trajetos, gerencie bibliotecas IGZ e exporte quantitativos."
+   },
+   "description": {
+    "en": "Model and edit members, sweep profiles along selected or drawn paths, and build assemblies with repeating IGZ components. The catalog includes 10531 documented international steel, aluminium and timber sections and accepts local folders of native IGZ profiles. Export quantity and cost reports to CSV or HTML. The extension includes a Help tab and runs with IngeTrazo's bundled dependencies.\n",
+    "es": "Modela y edita perfiles a lo largo de recorridos dibujados o seleccionados y crea conjuntos con componentes IGZ repetidos. El catálogo incluye 10531 secciones internacionales documentadas de acero, aluminio y madera y admite carpetas locales con perfiles IGZ. Exporta mediciones y costes a CSV o HTML. Incluye una pestaña de ayuda y utiliza las dependencias de IngeTrazo.\n",
+    "pt": "Modele perfis e conjuntos ao longo de trajetos desenhados ou selecionados. Use o catálogo de perfis documentados ou bibliotecas IGZ próprias. Exporte quantitativos e custos em CSV ou HTML.\n"
+   },
+   "reviewed": false,
+   "added_at": "2026-12-22T01:26Z",
+   "updated_at": "2026-12-29T11:24Z",
+   "screenshot_sha": "e2dd74d7d6588f07",
+   "thumb": "blackfox_profile_builder.webp"
   },
   {
    "id": "blackfox_skp_exporter",
@@ -598,13 +785,13 @@
   },
   {
    "id": "notepad",
-   "version": "1.2",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_notepad.py",
-   "sha256": "946656ac9524b6504339a78f72fec95613fdba449fa975b6f4992a304ea005c5",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_notepad.py",
+   "sha256": "b377a4dc111f1279b365a9accaadfeae1f36cdfe04e14d999504713d412bd30a",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -622,19 +809,85 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T20:48Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "d676b268b66f49e9",
    "thumb": "notepad.webp"
   },
   {
-   "id": "centre_finder",
-   "version": "1.1",
+   "id": "ed3d_tunnel_portals",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_centre_finder.py",
-   "sha256": "2c268b23bbbee602f8a08844650068d24f116a8f7bf5d02db91f564ee47d225f",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_tunnel_portals.py",
+   "sha256": "b07292aa14120c434936ee1e069993cc40c77229c4a3f6b00fff2bd6def80b8e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "fabrication"
+   ],
+   "screenshot": "ed3d_tunnel_portals.webp",
+   "name": {
+    "es": "Bocas de túnel 3D",
+    "en": "3D Tunnel Portals",
+    "pt": "Bocas de túnel 3D"
+   },
+   "summary": {
+    "es": "Bocas de túnel listas para imprimir a cualquier escala: muro frontal con arco de ladrillo o piedra y clave, pretil, pilastras o almenas, placa, muros de ala y revestimiento. Vía única, doble o estrecha. Cada pieza se imprime tumbada.",
+    "en": "Print-ready tunnel mouths at any scale: face wall with a brick or stone arch ring and keystone, parapet, pilasters or battlements, a plaque, wing walls and the tunnel lining. Single, double or narrow gauge. Every piece prints flat.",
+    "pt": "Bocas de túnel prontas a imprimir em qualquer escala: muro frontal com arco de tijolo ou pedra e fecho, parapeito, pilastras ou ameias, placa, muros de ala e revestimento. Via única, dupla ou estreita. Cada peça imprime-se deitada."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-14T17:27Z",
+   "updated_at": "2026-12-23T12:58Z",
+   "screenshot_sha": "2be8738f5e603999",
+   "thumb": "ed3d_tunnel_portals.webp"
+  },
+  {
+   "id": "igz_soapbubble",
+   "version": "1.0.1",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-soapbubble",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-soapbubble/releases/download/v1.0.1/igz_soapbubble-1.0.1.zip",
+   "sha256": "4fabfe96a00e9e464ffbf3ebf9afb5f31cb7eceeb2a61df2b31767305644e2d8",
+   "ingetrazo": "0.6.3.2",
+   "screenshot": "igz_soapbubble.png",
+   "tags": [
+    "architecture",
+    "structures"
+   ],
+   "name": {
+    "es": "Burbuja de Jabón",
+    "en": "Soap Bubble",
+    "pt": "Bolha de Sabão"
+   },
+   "summary": {
+    "es": "Superficies de burbuja de jabón y membranas mínimas a partir de un contorno 3D seleccionado o de presets paramétricos, más una herramienta de presión en vivo que infla o hunde una malla existente.",
+    "en": "Procedural soap-bubble and minimal-skin surfaces from a selected 3D contour or parametric presets, plus a live pressure tool that inflates or depresses an existing mesh along its normals.",
+    "pt": "Superfícies de bolha de sabão e membranas mínimas a partir de um contorno 3D selecionado ou de presets paramétricos, mais uma ferramenta de pressão ao vivo que infla ou afunda uma malha existente."
+   },
+   "description": {
+    "es": "Genera superficies de burbuja y membranas mínimas directamente en la vista de IngeTrazo, a partir de un contorno 3D seleccionado (aristas, vértices o curvas) o de presets paramétricos: cúpula neumática, paraboloide hiperbólico y silla de montar. La malla se relaja con suavizado laplaciano iterativo para equilibrar la tensión superficial, se orienta automáticamente y puede crearse como grupo independiente. La herramienta Burbuja de Presión infla o hunde una malla existente a lo largo de sus normales, con vista previa en vivo mientras se arrastra el control, indicador de magnitud y dirección, y deshacer/rehacer integrado en el historial del modelo.",
+    "en": "Generates soap-bubble and minimal-skin surfaces directly in the IngeTrazo viewport, either from a selected 3D contour (edges, vertices or curves) or from parametric presets: pneumatic dome, hyperbolic paraboloid and saddle. The mesh is relaxed with iterative Laplacian smoothing to balance surface tension, faces are oriented automatically, and the result can be created as its own group. The Bubble Pressure tool inflates or depresses an existing mesh along its normals, with a live preview while the slider is dragged, a magnitude and direction indicator, and undo/redo integrated into the model history.",
+    "pt": "Gera superfícies de bolha e membranas mínimas diretamente na viewport do IngeTrazo, a partir de um contorno 3D selecionado (arestas, vértices ou curvas) ou de presets paramétricos: cúpula pneumática, parabolóide hiperbólico e sela. A malha é relaxada com suavização laplaciana iterativa para equilibrar a tensão superficial, as faces são orientadas automaticamente e o resultado pode ser criado como um grupo próprio. A ferramenta Pressão da Bolha infla ou afunda uma malha existente ao longo das normais, com pré-visualização ao vivo enquanto o controle é arrastado, indicador de magnitude e direção, e desfazer/refazer integrado ao histórico do modelo."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-12T04:53Z",
+   "updated_at": "2026-12-12T04:53Z",
+   "screenshot_sha": "5faa77faf3202a53",
+   "thumb": "igz_soapbubble.webp"
+  },
+  {
+   "id": "centre_finder",
+   "version": "1.3",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_centre_finder.py",
+   "sha256": "6a459c308851f1312892472f2b55a827352e1df46815d19f65968c1343c28dbf",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -653,23 +906,24 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
-   "updated_at": "2026-11-19T20:39Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "cbfac86dec65b8f5",
    "thumb": "centre_finder.webp"
   },
   {
    "id": "ed3d_update_checker",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/e19ac2a013e90f4be632f1c82700efad2891dcc1/plugins/3D_Eddys/ed3d_update_checker.py",
-   "sha256": "9430662b7be70282e18880516def21aab98e12e6ee4a0325f014fa1ce22a20d4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_update_checker.py",
+   "sha256": "ce14f4ddb57790a5fa914e5f7fd07f3dd6733c5696d7388a2e90311fb4fd8854",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
    ],
+   "screenshot": "ed3d_update_checker.webp",
    "name": {
     "es": "Buscar actualizaciones 3D",
     "en": "3D Check for Updates",
@@ -682,17 +936,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-11-22T23:34Z"
+   "updated_at": "2026-12-09T23:42Z",
+   "screenshot_sha": "da8f9ea1185e2e8e",
+   "thumb": "ed3d_update_checker.webp"
   },
   {
    "id": "find_replace",
-   "version": "1.1",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_find_replace.py",
-   "sha256": "17ab8788bd59663c47c5321dcc741fc9a786587643d9b6079e63b373703724ac",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_find_replace.py",
+   "sha256": "b6661141b89907d535273649d52f811b9cf562fa3592a11e405fe0d6a38f2e01",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity",
@@ -711,7 +967,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-11-19T20:45Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "bd26f1a5d2c660d6",
    "thumb": "find_replace.webp"
   },
@@ -785,13 +1041,13 @@
   },
   {
    "id": "gutters_downpipes",
-   "version": "1.5",
+   "version": "1.7",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/24124eafe78aad60a4dfa87768cc1744cff7c5f4/plugins/3D_Eddys/ed3d_gutters_downpipes.py",
-   "sha256": "db6b22c67c5c21b8b2a7376388e40eff6fa4c5012c3ac63de4c849cd856db363",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_gutters_downpipes.py",
+   "sha256": "4b9f5122814da626c1578bd3e02b8dc0dd515f34f2703cb84907cd811f8ca9be",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -809,19 +1065,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-20T21:14Z",
-   "screenshot_sha": "284fa7deb20f0bda",
+   "updated_at": "2026-12-09T23:42Z",
+   "screenshot_sha": "ce543dc2da605cf9",
    "thumb": "gutters_downpipes.webp"
   },
   {
    "id": "layers_colours",
-   "version": "1.5",
+   "version": "5.33",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/e19ac2a013e90f4be632f1c82700efad2891dcc1/plugins/3D_Eddys/ed3d_layers_colours.py",
-   "sha256": "1068c54cbfe6f1fe676b90a37b179f77c11474f6d14d65ae60a8deb2ca0c1f16",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_layers_colours.py",
+   "sha256": "1c5ada857864a50539070f369af31d50ff9a726e69f48b7271314595c7ac6894",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity",
@@ -840,9 +1096,100 @@
    },
    "reviewed": false,
    "added_at": "2026-11-14T17:46Z",
-   "updated_at": "2026-11-22T22:03Z",
+   "updated_at": "2026-12-21T15:57Z",
    "screenshot_sha": "6df771eb5f3c7bba",
    "thumb": "layers_colours.webp"
+  },
+  {
+   "id": "ed3d_wagon_loads",
+   "version": "1.7",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_wagon_loads.py",
+   "sha256": "c83eaa22966833651853c83a1ea0c5b9b3826a4699c25db0e175f432db109bb8",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "fabrication"
+   ],
+   "screenshot": "ed3d_wagon_loads.webp",
+   "name": {
+    "es": "Cargas de vagón 3D",
+    "en": "3D Wagon Loads",
+    "pt": "Cargas de vagão 3D"
+   },
+   "summary": {
+    "es": "Cargas para vagones listas para imprimir: barriles, bidones, lecheras, cajas, sacos, madera, troncos, tubos, montones y cargas mixtas, con una lona atada. La lona necesita Blender instalado (gratis, blender.org); las cargas no.",
+    "en": "Print-ready wagon loads: barrels, drums, churns, crates, sacks, timber, logs, pipes, heaps and mixed loads, with a roped tarpaulin over the top. The sheet needs Blender installed (free, blender.org); the loads don't.",
+    "pt": "Cargas de vagão prontas a imprimir: barris, bidões, bilhas, caixotes, sacos, madeira, troncos, tubos, montes e cargas mistas, com uma lona atada. A lona precisa do Blender instalado (grátis, blender.org); as cargas não."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-14T17:27Z",
+   "updated_at": "2026-12-18T16:34Z",
+   "screenshot_sha": "2489685b6ce49665",
+   "thumb": "ed3d_wagon_loads.webp"
+  },
+  {
+   "id": "signs",
+   "version": "1.1",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_signs.py",
+   "sha256": "f4bdde2b5a21db98d987a4fbdc1a31fa89f409262e204fdcfabeddb3d3651b29",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "signs.webp",
+   "name": {
+    "es": "Carteles y letreros 3D",
+    "en": "3D Signs & Boards",
+    "pt": "Placas e letreiros 3D"
+   },
+   "summary": {
+    "es": "Letreros de nombre de estación, tótems y rótulos ferroviarios, placas esmaltadas y carteles con letras en relieve, en la pared o sobre postes, con farolas e imágenes en blanco y negro, listos para imprimir.",
+    "en": "Station name boards, railway totems, roundels, enamel signs and posters with raised lettering, on a wall or on posts, with lamps and black and white pictures, ready to print.",
+    "pt": "Placas de nome de estação, totens e rodelas ferroviárias, placas esmaltadas e cartazes com letras em relevo, na parede ou em postes, com candeeiros e imagens a preto e branco, prontos a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-09T23:43Z",
+   "screenshot_sha": "35ddc29f18990a5b",
+   "thumb": "signs.webp"
+  },
+  {
+   "id": "juego_monedas",
+   "version": "0.6.6",
+   "author": "IngeTrazo",
+   "author_url": "https://github.com/ingelibre",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/juego_monedas.py",
+   "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/juego_monedas.py",
+   "sha256": "136e46ba9b394cdd66d99739a2008996a5c19f1d7575ec144cf20e937f467476",
+   "screenshot": "juego_monedas.webp",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "gaming",
+    "education"
+   ],
+   "name": {
+    "es": "Caza de monedas",
+    "en": "Coin hunt",
+    "pt": "Caça às moedas"
+   },
+   "summary": {
+    "es": "Un juego pequeño en tu propio modelo: una bola recoge monedas contra reloj, sube gradas, choca con los muros y empuja una caja, con teclado o mando. Es la plantilla para hacer tu juego.",
+    "en": "A small game in your own model: a ball collects coins before time runs out, climbs steps, stops at walls and pushes a crate, with keyboard or game pad. It is the template to make your own game; the model never changes.",
+    "pt": "Um pequeno jogo dentro do seu próprio modelo: uma bola recolhe moedas antes que o tempo acabe, sobe degraus, para nas paredes e empurra uma caixa, com teclado ou controle. É o modelo para fazer o seu próprio jogo; o modelo nunca muda."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:54Z",
+   "updated_at": "2026-12-18T16:54Z",
+   "screenshot_sha": "71aeac9c0058b086",
+   "thumb": "juego_monedas.webp"
   },
   {
    "id": "chakkree_tools",
@@ -883,14 +1230,45 @@
    "thumb": "chakkree_tools.webp"
   },
   {
+   "id": "sheetmetal",
+   "version": "0.3.27",
+   "author": "Nicolas Marc",
+   "author_url": "https://github.com/nicolasmarc",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/nicolasmarc/ingetrazo-sheetmetal",
+   "download": "https://github.com/nicolasmarc/ingetrazo-sheetmetal/releases/download/v0.3.27/sheetmetal-0.3.27.zip",
+   "sha256": "1e59140cde4b1b4053a72a605998c4fb5f7c11ede2de1c36c6757ba8a4598a52",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "fabrication",
+    "drawing"
+   ],
+   "screenshot": "sheetmetal.png",
+   "name": {
+    "es": "Chapa (plegado y transiciones)",
+    "en": "Sheet Metal (folds and lofts)",
+    "pt": "Chapa (dobras e transições)"
+   },
+   "summary": {
+    "es": "Chapas plegadas con tiradores: tira de un lado para doblar una pestaña, gira el arco para el ángulo, escribe el valor. Transición de chapa desarrollable (cuadrado a redondo, conos). Desarrollo exacto con factor K y reglas de taller.",
+    "en": "Folded sheet parts by handles: pull an edge to fold a flange, turn the arc for its angle, type the value. Developable sheet lofts (square to round, cones). Exact flat pattern with K-factor, checked against shop rules.",
+    "pt": "Chapas dobradas com alças: puxe um lado para dobrar uma aba, gire o arco para o ângulo, digite o valor. Transição de chapa desenvolvível (quadrado para redondo, cones). Planificação exata com fator K e regras de oficina."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-29T21:01Z",
+   "updated_at": "2026-12-29T21:01Z",
+   "screenshot_sha": "356c4321ec08a897",
+   "thumb": "sheetmetal.webp"
+  },
+  {
    "id": "corrugated_iron",
-   "version": "1.4",
+   "version": "1.6",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_corrugated_iron.py",
-   "sha256": "7345d95789297f0f9f1de8bbcc7bbf59b19a5c22e73452f727f4e9db27c86d27",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_corrugated_iron.py",
+   "sha256": "a892d3f96cf5bf14a5ba430e2b352fe6ac66a546201d1d6ee5a0e201e100e3a9",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -909,19 +1287,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:47Z",
-   "updated_at": "2026-11-19T20:42Z",
-   "screenshot_sha": "2821b16349d0bc40",
+   "updated_at": "2026-12-16T16:01Z",
+   "screenshot_sha": "ad1740c3f1bd72f8",
    "thumb": "corrugated_iron.webp"
   },
   {
    "id": "chimneys",
-   "version": "1.6",
+   "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_chimneys.py",
-   "sha256": "306a4697fadea6c8461fe7e02877144afadfb2889fed3f9c681d71ab6729fa89",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_chimneys.py",
+   "sha256": "456cb09f2f22477ea3f61abf3b9befe7175ca939744e65dc12677bb84a96d747",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -940,19 +1318,55 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
-   "updated_at": "2026-11-19T20:40Z",
-   "screenshot_sha": "7215cd0a7e0a7550",
+   "updated_at": "2026-12-09T23:41Z",
+   "screenshot_sha": "d478ce64ad9f003a",
    "thumb": "chimneys.webp"
   },
   {
+   "id": "igz_dynamic_sky",
+   "version": "1.0.1",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-dynamic_sky/releases/download/v1.0.1/igz_dynamic_sky-1.0.1.zip",
+   "sha256": "9713d47e9e85d108f37735b528943e3bd37e8953911021007e71ca74c4eb92b4",
+   "ingetrazo": "0.6.6",
+   "screenshot": "igz_dynamic_sky.png",
+   "tags": [
+    "rendering",
+    "architecture"
+   ],
+   "name": {
+    "es": "Cielo Dinámico",
+    "en": "Dynamic Sky",
+    "pt": "Céu Dinâmico"
+   },
+   "summary": {
+    "es": "Cielo y suelo por hora del día, con temperatura de color Kelvin y modelos CIE (claro y cubierto), más un degradado propio de dos colores aplicado al estilo de la vista.",
+    "en": "Time-of-day sky and ground presets with Kelvin colour temperature and CIE clear/overcast models, plus a custom two-colour gradient applied to the viewport style.",
+    "pt": "Céu e solo por hora do dia, com temperatura de cor Kelvin e modelos CIE (claro e nublado), mais um degradado próprio de duas cores aplicado ao estilo da viewport."
+   },
+   "description": {
+    "es": "Ajusta el cielo y el suelo de la vista desde un panel lateral acoplable: presets por hora (amanecer, mañana, mediodía, tarde, atardecer y noche) o una hora HH:MM convertida a temperatura de color correlacionada (2000 K–9000 K), modelos CIE de cielo claro y cubierto, y un degradado personalizado con colores propios de cenit y horizonte. El cielo puede ser sólido, degradado o ninguno; el suelo puede modularse con las horas de luz o aplicarse en un color fijo de referencia. Con «Update style» activo, los cambios incrementan la versión de la escena para que el viewport los repinte, y el panel muestra una vista previa en vivo del degradado, la hora y la temperatura.",
+    "en": "Sets the viewport sky and ground from a dockable side panel: time-of-day presets (dawn, morning, noon, afternoon, dusk and night) or a custom HH:MM time converted to correlated colour temperature (2000 K–9000 K), CIE clear-sky and overcast-sky models, and a custom gradient with your own zenith and horizon colours. The sky can be solid, a gradient or none; the ground can follow daylight hours or be applied as a fixed reference colour. With «Update style» on, every change bumps the scene version so the viewport repaints, and the panel shows a live preview of the gradient, the time and the temperature.",
+    "pt": "Ajusta o céu e o solo da viewport a partir de um painel lateral acoplável: presets por hora (amanhecer, manhã, meio-dia, tarde, entardecer e noite) ou uma hora HH:MM convertida em temperatura de cor correlacionada (2000 K–9000 K), modelos CIE de céu claro e nublado, e um degradado próprio com cores de zênite e horizonte. O céu pode ser sólido, degradado ou nenhum; o solo pode acompanhar as horas de luz ou ser aplicado numa cor de referência fixa. Com «Update style» ligado, cada mudança incrementa a versão da cena para a viewport repintar, e o painel mostra uma prévia ao vivo do degradado, da hora e da temperatura."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:32Z",
+   "updated_at": "2026-12-27T06:28Z",
+   "screenshot_sha": "5d8ebfa7ba5dff59",
+   "thumb": "igz_dynamic_sky.webp"
+  },
+  {
    "id": "place_along",
-   "version": "1.2",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_place_along.py",
-   "sha256": "ed61f3b8e5c7fc0012a8bf725c7d9fae180b600f9de82bd522bd6aafe02bfdb4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_place_along.py",
+   "sha256": "abd07a14572413d51db472ab148cfe9219860e50315dfc61653a9dd491f834ed",
    "ingetrazo": "0.5.11",
    "tags": [
     "fabrication",
@@ -971,7 +1385,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-11-19T20:49Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "de806616afac5a2d",
    "thumb": "place_along.webp"
   },
@@ -1009,75 +1423,6 @@
    "updated_at": "2026-11-12T15:43Z",
    "screenshot_sha": "73bfcf089d2741d1",
    "thumb": "dynamic-components.webp"
-  },
-  {
-   "id": "dc_tools",
-   "version": "0.3.7",
-   "author": "moominot",
-   "author_url": "https://github.com/moominot",
-   "license": "GPL-3.0-or-later",
-   "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/dc_tools-v0.3.7/dc_tools-0.3.7.zip",
-   "sha256": "167b73ab2d7410fb86942d87c137432a2b26f800bb068f153c5ba2bad07d40d9",
-   "ingetrazo": "0.6.2.1",
-   "tags": [
-    "architecture",
-    "productivity"
-   ],
-   "screenshot": "dc_tools.png",
-   "name": {
-    "es": "Componentes dinámicos: opciones y fórmulas",
-    "en": "Dynamic components: options and formulas",
-    "pt": "Componentes dinâmicos: opções e fórmulas"
-   },
-   "summary": {
-    "es": "Cambia las opciones de un componente dinámico y redibújalo (copias, piezas ocultas, medidas, giros, materiales), o haz dinámicos tus componentes y escribe sus atributos y fórmulas. Un botón ? explica cada función.",
-    "en": "Change a dynamic component's options and redraw it (copies, hidden parts, sizes, rotations, materials), or make your own components dynamic and write their attributes and formulas. A ? button explains every function.",
-    "pt": "Mude as opções de um componente dinâmico e redesenhe-o (cópias, peças ocultas, medidas, rotações, materiais), ou torne seus componentes dinâmicos e escreva atributos e fórmulas. Um botão ? explica cada função."
-   },
-   "description": {
-    "en": "Component Options shows a dynamic component's options and redraws it by the .skp format's rules: copies, hidden parts, sizes, positions, rotations, materials and LenX/LenY/LenZ resizing, checked part by part against the original program's redraw. Component Attributes makes a group dynamic and edits attributes and formulas per part, also inside an open group, where a nested part sees its parent (Parent!LenX). IngeTrazo's Scale tool shows only the handles a component's ScaleTool attribute allows, and a scaled dynamic component is redrawn at its new size instead of stretched. Every change is one undo step. Works on components imported with «Parametric components from .skp» or made here; needs no .skp file. Formula interpreter from d1rty-pixel's Dynamic Components (no eval, with limits on size and depth)."
-   },
-   "reviewed": false,
-   "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-11-24T19:00Z",
-   "screenshot_sha": "fd4f2744072271f7",
-   "thumb": "dc_tools.webp"
-  },
-  {
-   "id": "skp_dc_import",
-   "version": "0.8.1",
-   "author": "moominot",
-   "author_url": "https://github.com/moominot",
-   "license": "GPL-3.0-or-later",
-   "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.8.1/skp_dc_import-0.8.1.zip",
-   "sha256": "b05d254af75767c6f03f91f1687ccac86fa9cd3117745ff14769d514cd90d1f7",
-   "ingetrazo": "0.6.2.1",
-   "tags": [
-    "import-export",
-    "architecture",
-    "productivity"
-   ],
-   "screenshot": "skp_dc_import.png",
-   "name": {
-    "es": "Componentes paramétricos desde .skp",
-    "en": "Parametric components from .skp",
-    "pt": "Componentes paramétricos de .skp"
-   },
-   "summary": {
-    "es": "Abre archivos .skp conservando sus componentes y los atributos, fórmulas y opciones dinámicos de cada pieza, y vuelve a guardar el dibujo en .skp con ellos. Se editan con «Componentes dinámicos: opciones y fórmulas».",
-    "en": "Open .skp files keeping their components and each part's dynamic attributes, formulas and options, and save the drawing back to .skp with them. Edit them with «Dynamic components: options and formulas».",
-    "pt": "Abre arquivos .skp mantendo seus componentes e os atributos, fórmulas e opções dinâmicos de cada peça, e salva o desenho de volta em .skp com eles. Edite-os com «Componentes dinâmicos: opções e fórmulas»."
-   },
-   "description": {
-    "en": "Imports a .skp with its component tree: every part becomes a nested IngeTrazo component, repeated parts share their geometry, and each part keeps its dynamic attributes, formulas and options. A dynamic component saved as its own file (a library component) comes in as one component with its top-level options. Every .skp version is read, 2020 and older included (a newer OpenSKP is bundled to read definition and model attributes). Export .skp writes groups, components, materials, textures and that data in the 2017 format, so the components keep working as dynamic components. Options and formulas are edited with the separate «Dynamic components: options and formulas» extension (dc_tools). Note: .skp export uses OpenSKP's blank template, which is not included: the settings window downloads it from OpenSKP (fixed commit, SHA-256 checked) or takes your own copy. Import works without it."
-   },
-   "reviewed": false,
-   "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-11-24T19:08Z",
-   "screenshot_sha": "fd4f2744072271f7",
-   "thumb": "skp_dc_import.webp"
   },
   {
    "id": "lines_connect",
@@ -1170,6 +1515,36 @@
    "updated_at": "2026-10-19T04:41Z",
    "screenshot_sha": "1b313cca345647af",
    "thumb": "loop_cut.webp"
+  },
+  {
+   "id": "ed3d_laser_cut",
+   "version": "4.20",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/9cb9b1e1ed3d6a1bdd30ea3653908f892dd8e402/plugins/3D_Eddys/ed3d_laser_cut.py",
+   "sha256": "ba7baa60602067ed51d2621294ac1e6c4877a361292e4994bb29e18f67401667",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "fabrication"
+   ],
+   "screenshot": "ed3d_laser_cut.webp",
+   "name": {
+    "es": "Corte láser 3D",
+    "en": "3D Laser Cut",
+    "pt": "Corte a laser 3D"
+   },
+   "summary": {
+    "es": "Convierte un edificio en piezas planas para tu cortadora láser, a cualquier escala: ladrillos y tejas marcados, juntas dentadas o a inglete, base con ranuras, SVG, DXF y guía de montaje. Fresadora CNC: experimental.",
+    "en": "Turns a building into flat pieces for your laser cutter, at any scale: bricks and tiles scored on, finger joints or mitred corners, a slotted base, SVG and DXF sheets and a building guide. CNC router: experimental.",
+    "pt": "Transforma um edifício em peças planas para a sua cortadora a laser, em qualquer escala: tijolos e telhas marcados, juntas dentadas ou em meia-esquadria, base com ranhuras, SVG, DXF e guia de montagem. CNC: experimental."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-29T11:23Z",
+   "updated_at": "2026-12-29T11:23Z",
+   "screenshot_sha": "cb22b74f1198be84",
+   "thumb": "ed3d_laser_cut.webp"
   },
   {
    "id": "angle_dimension",
@@ -1298,6 +1673,36 @@
    "thumb": "quadrify_tool.webp"
   },
   {
+   "id": "ed3d_bend",
+   "version": "3.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_bend.py",
+   "sha256": "8be67d8ee9907a78e8902efd3f95c91f5da8d88e4d0bdc2480386d16f1fea50b",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing"
+   ],
+   "screenshot": "ed3d_bend.webp",
+   "name": {
+    "es": "Curvar 3D",
+    "en": "3D Bend",
+    "pt": "Curvar 3D"
+   },
+   "summary": {
+    "es": "Curva cualquier objeto: alrededor de un arco por ángulo o radio, desde la cara que eliges tirando de una flecha, o a lo largo de una línea dibujada; hasta una vuelta completa. Puentes con sus ladrillos incluidos.",
+    "en": "Bend anything: round a curve by angle or radius, from a face you pick by pulling a red arrow, or along a line you draw - right round to a full ring. Whole bridges bend with their brickwork.",
+    "pt": "Curva qualquer objeto: à volta de um arco por ângulo ou raio, a partir da face que escolhe puxando uma seta, ou ao longo de uma linha desenhada; até uma volta completa. Pontes com os tijolos incluídos."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-14T17:26Z",
+   "updated_at": "2026-12-21T15:57Z",
+   "screenshot_sha": "9368ac01b65444e4",
+   "thumb": "ed3d_bend.webp"
+  },
+  {
    "id": "ifc_editor",
    "version": "1.1",
    "author": "smokey7428",
@@ -1327,6 +1732,68 @@
    "updated_at": "2026-10-20T18:59Z",
    "screenshot_sha": "0a311b295107127b",
    "thumb": "ifc_editor.webp"
+  },
+  {
+   "id": "photo_to_building",
+   "version": "1.1",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_photo_to_building.py",
+   "sha256": "28abdd46a5ae2e822d909df7219d9604827b0b0ecc2135986ee78b48ea7f6644",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "photo_to_building.webp",
+   "name": {
+    "es": "De foto a edificio 3D",
+    "en": "3D Photo to Building",
+    "pt": "De foto a edifício 3D"
+   },
+   "summary": {
+    "es": "Convierte la foto de un edificio real en un modelo listo para imprimir: muros, ventanas, puertas, miradores y tejado. Necesita Planta 3D y Huecos 3D (instálalos primero). Blender es opcional.",
+    "en": "Turn a photo of a real building into a print-ready model: walls, windows, doors, bays and roof. Needs 3D Floor Plan and 3D Openings (install them first). Blender is optional, for matching the photo.",
+    "pt": "Transforma a foto de um edifício real num modelo pronto a imprimir: paredes, janelas, portas, marquises e telhado. Precisa de Planta 3D e Vãos 3D (instala-os primeiro). O Blender é opcional."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-01T20:47Z",
+   "updated_at": "2026-12-09T23:42Z",
+   "screenshot_sha": "2ff05e164d6b187f",
+   "thumb": "photo_to_building.webp"
+  },
+  {
+   "id": "muro_demolicion",
+   "version": "0.6.6",
+   "author": "IngeTrazo",
+   "author_url": "https://github.com/ingelibre",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/ingelibre/ingetrazo/blob/v0.6.6/examples/games/muro_demolicion.py",
+   "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/games/muro_demolicion.py",
+   "sha256": "b7e2343c2e5d3d112fedfba69e31bac2b9465f1a6fa8a3c2fd2ef037097f2e35",
+   "screenshot": "muro_demolicion.webp",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "gaming",
+    "physics",
+    "education"
+   ],
+   "name": {
+    "es": "Demolición de muro",
+    "en": "Wall demolition",
+    "pt": "Demolição de muro"
+   },
+   "summary": {
+    "es": "Un muro de 247 bloques y una grúa con bola de demolición en tu modelo: derríbalo con la bola, lanzando bolas o con una explosión, y mira caer los escombros con física real. Necesita el motor Rust.",
+    "en": "A 247-block wall and a crane with a wrecking ball in your model: bring it down with the ball, by throwing balls or with an explosion, and watch the rubble fall with real physics. Needs the Rust engine.",
+    "pt": "Um muro de 247 blocos e um guindaste com bola de demolição no seu modelo: derrube-o com a bola, lançando bolas ou com uma explosão, e veja os escombros caírem com física real. Precisa do motor Rust."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:54Z",
+   "updated_at": "2026-12-18T16:54Z",
+   "screenshot_sha": "9417881cf4b42173",
+   "thumb": "muro_demolicion.webp"
   },
   {
    "id": "multi_viewport",
@@ -1416,14 +1883,14 @@
   },
   {
    "id": "divide_points",
-   "version": "0.2.2",
+   "version": "0.2.3",
    "author": "G. Andreotti",
    "author_url": "https://github.com/joejivaros",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/joejivaros/Plugin",
    "screenshot": "divide_points.png",
-   "download": "https://github.com/joejivaros/Plugin/releases/download/divide_points-v0.2.2/divide_points-v0.2.2.zip",
-   "sha256": "0977be7c85df33c39330e41c2018cf69b556cc45d01e10619f3a30e71d1fce28",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/divide_points-v0.2.3/divide_points-v0.2.3.zip",
+   "sha256": "0e1c43a389d257d6ec57aaee0efa4adcf5d4122a6f35b4b7661c07496f769f5e",
    "ingetrazo": "0.5.7",
    "tags": [
     "drawing",
@@ -1441,9 +1908,45 @@
    },
    "reviewed": false,
    "added_at": "2026-10-13T22:15Z",
-   "updated_at": "2026-10-26T19:18Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "9904a72d55914fea",
    "thumb": "divide_points.webp"
+  },
+  {
+   "id": "draupr_render",
+   "version": "1.3",
+   "author": "Sam Moradi",
+   "author_url": "https://github.com/samgreat1402",
+   "license": "MIT",
+   "repository": "https://github.com/samgreat1402/draupr-render-ingetrazo",
+   "download": "https://github.com/samgreat1402/draupr-render-ingetrazo/releases/download/v1.3/draupr_render-1.3.zip",
+   "sha256": "a35b58cd03f93202db2cb8822f09971c6b79c7e089157996575283e98224c4a9",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "rendering",
+    "productivity"
+   ],
+   "screenshot": "draupr_render.webp",
+   "name": {
+    "en": "Draupr Render",
+    "es": "Draupr Render",
+    "pt": "Draupr Render"
+   },
+   "summary": {
+    "en": "Material Studio in IngeTrazo: edit finishes, maps and mapping; find Poly Haven and AmbientCG materials; paint faces. The Draupr Render viewer (draupr_shell_app.exe) is Windows only; download it from the release page.",
+    "es": "Material Studio en IngeTrazo: edita acabados, mapas y mapeado; busca materiales Poly Haven y AmbientCG; píntalos en caras seleccionadas. El visor Draupr Render (draupr_shell_app.exe) es solo para Windows; descárgalo en las versiones.",
+    "pt": "Material Studio no IngeTrazo: edita acabamentos, mapas e mapeamento; procura materiais Poly Haven e AmbientCG; pinta faces. O visualizador Draupr Render (draupr_shell_app.exe) é só para Windows; descarrega-o na página de versões."
+   },
+   "description": {
+    "en": "Draupr Render adds the Material Studio panel to IngeTrazo and the standalone Draupr Render viewer.\n\n- Material Studio (inside IngeTrazo): edit finishes, maps and mapping; search Poly Haven and AmbientCG materials; paint them on selected faces; save your own presets.\n- Viewer: draupr_shell_app.exe shows the same scene, camera, lights and materials, and follows the Material Studio session.\n\nPlatform: the viewer (draupr_shell_app.exe) is Windows 64-bit only.\nDownload the viewer: https://github.com/samgreat1402/draupr-render-ingetrazo/releases/tag/v1.3 (file Draupr_Render-1.3-win64.zip).\nAuthor: Sam Moradi (https://github.com/samgreat1402). Licence: MIT.\nInstall the panel: Extensions > Manage extensions... > Draupr Render > Install. For the viewer, download the ZIP, extract it and run Install Draupr Render.bat.",
+    "es": "Draupr Render añade el panel Material Studio a IngeTrazo y el visor autónomo Draupr Render.\n\n- Material Studio (dentro de IngeTrazo): edita acabados, mapas y mapeado; busca materiales Poly Haven y AmbientCG; píntalos en caras seleccionadas; guarda tus propios ajustes.\n- Visor: draupr_shell_app.exe muestra la misma escena, cámara, luces y materiales, y sigue la sesión de Material Studio.\n\nPlataforma: el visor (draupr_shell_app.exe) es solo para Windows de 64 bits.\nDescarga del visor: https://github.com/samgreat1402/draupr-render-ingetrazo/releases/tag/v1.2 (archivo Draupr_Render-1.2-win64.zip).\nAutor: samgreat1402 (https://github.com/samgreat1402). Licencia: MIT.\nInstalar el panel: Extensiones > Gestionar extensiones... > Draupr Render > Instalar. Para el visor, descarga el ZIP, extráelo y ejecuta Install Draupr Render.bat.",
+    "pt": "O Draupr Render adiciona o painel Material Studio ao IngeTrazo e o visualizador autónomo Draupr Render.\n\n- Material Studio (dentro do IngeTrazo): edita acabamentos, mapas e mapeamento; procura materiais Poly Haven e AmbientCG; pinta-os nas faces selecionadas; guarda os teus próprios ajustes.\n- Visualizador: draupr_shell_app.exe mostra a mesma cena, câmara, luzes e materiais, e segue a sessão do Material Studio.\n\nPlataforma: o visualizador (draupr_shell_app.exe) é só para Windows de 64 bits.\nDownload do visualizador: https://github.com/samgreat1402/draupr-render-ingetrazo/releases/tag/v1.2 (ficheiro Draupr_Render-1.2-win64.zip).\nAutor: samgreat1402 (https://github.com/samgreat1402). Licença: MIT.\nInstalar o painel: Extensões > Gerir extensões... > Draupr Render > Instalar. Para o visualizador, descarrega o ZIP, extrai-o e executa Install Draupr Render.bat."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-23T20:58Z",
+   "updated_at": "2026-12-29T11:26Z",
+   "screenshot_sha": "4b51d178769162c8",
+   "thumb": "draupr_render.webp"
   },
   {
    "id": "node_editor",
@@ -1477,14 +1980,76 @@
    "thumb": "node_editor.webp"
   },
   {
-   "id": "quick_links",
+   "id": "ed3d_joint_push_pull",
    "version": "1.1",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/696083f24d35aff1d7e9d8c190ae29de254f0f95/plugins/3D_Eddys/ed3d_quick_links.py",
-   "sha256": "1eef3e0181664f602f217bb5648619bd9b0afdb094acbe26b506e574ced383a2",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_joint_push_pull.py",
+   "sha256": "51ec53e03e683ac99d3301d8149aecc34557ed3761d8b387c24f51366cea6c9f",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing"
+   ],
+   "screenshot": "ed3d_joint_push_pull.webp",
+   "name": {
+    "es": "Empujar/tirar y escalar 3D",
+    "en": "3D Push Pull / Scale",
+    "pt": "Empurrar/puxar e escalar 3D"
+   },
+   "summary": {
+    "es": "Engrosa superficies curvas o agranda formas con el ratón (un cilindro sigue siendo un cilindro), o escala una forma entera a una medida exacta o un porcentaje. Con Deshacer.",
+    "en": "Thicken curved surfaces or grow shapes with the mouse (a cylinder stays a cylinder), or scale a whole shape to an exact size or percentage. With Undo.",
+    "pt": "Engrossa superfícies curvas ou aumenta formas com o rato (um cilindro continua cilindro), ou escala uma forma inteira a uma medida exata ou percentagem. Com Desfazer."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
+   "screenshot_sha": "0b6edbd34ae4034f",
+   "thumb": "ed3d_joint_push_pull.webp"
+  },
+  {
+   "id": "en_vivo",
+   "version": "0.6.6",
+   "author": "IngeTrazo",
+   "author_url": "https://github.com/ingelibre",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/ingelibre/ingetrazo/tree/v0.6.6/examples/extensions/en_vivo",
+   "download": "https://raw.githubusercontent.com/ingelibre/ingetrazo/v0.6.6/examples/catalog/en_vivo.zip",
+   "sha256": "ee1bfc16fbab6ae55553bbd1959f0baba34030eae6e2d03e108abdd091056d9e",
+   "screenshot": "en_vivo.webp",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "productivity",
+    "architecture",
+    "education"
+   ],
+   "name": {
+    "es": "En vivo",
+    "en": "Live",
+    "pt": "Ao vivo"
+   },
+   "summary": {
+    "es": "Comparte el modelo que dibujas con un enlace secreto en tu red: los invitados lo ven cambiar en su navegador, siguen tu cámara o recorren solos, y conversan contigo en un chat. Viene instalada.",
+    "en": "Share the model you are drawing with a secret link on your network: guests watch it change in their browser, follow your camera or walk on their own, and talk with you in a chat. Comes installed.",
+    "pt": "Compartilhe o modelo que você desenha com um link secreto na sua rede: os convidados o veem mudar no navegador, seguem sua câmera ou passeiam sozinhos e conversam com você num chat. Vem instalada."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:54Z",
+   "updated_at": "2026-12-18T16:54Z",
+   "screenshot_sha": "65c4289c6044c80c",
+   "thumb": "en_vivo.webp"
+  },
+  {
+   "id": "quick_links",
+   "version": "1.2",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_quick_links.py",
+   "sha256": "43ed408eb80d98662571b6796bcde24ec14c98edcb76af1227a13d0c6d43a435",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -1502,19 +2067,50 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:36Z",
-   "updated_at": "2026-11-15T17:49Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "127b584e4740ef69",
    "thumb": "quick_links.webp"
   },
   {
-   "id": "wrap",
-   "version": "1.3",
+   "id": "ed3d_age_it",
+   "version": "4.6",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/85e931a17e1a9c4fa6f4a9a1c2d565d6a87b0e8f/plugins/3D_Eddys/ed3d_wrap.py",
-   "sha256": "0e6f8a33ab53bf9947e1737b1cc84abb77a26c67ace29cec9f13624a97bd9a0a",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/1c9a2c8cb2a74d430197eaa871833e1da3b35e6d/plugins/3D_Eddys/ed3d_age_it.py",
+   "sha256": "90fa4eec0ddb8e4b4cc05e884b0b0b48c2e91f55aaa8e7c6a2fcce3bab807c1e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_age_it.webp",
+   "name": {
+    "es": "Envejecer 3D",
+    "en": "3D Age It",
+    "pt": "Envelhecer 3D"
+   },
+   "summary": {
+    "es": "Envejece edificios y puentes para imprimir: cinco niveles, de ligeramente desgastado a ruina bombardeada, con pizarras caídas, ladrillos rotos, grietas, tejados hundidos, derrumbes y escombros. Se hace en Blender, que debe estar instalado.",
+    "en": "Ages buildings and bridges ready to print: five levels from Lightly weathered to Blitzed ruin, with slipped slates, broken bricks, cracks, sagging roofs, collapses and rubble. Done in Blender, which must be installed.",
+    "pt": "Envelhece edifícios e pontes prontos a imprimir: cinco níveis, de ligeiramente gasto a ruína bombardeada, com ardósias caídas, tijolos partidos, fendas, telhados abatidos, derrocadas e entulho. Feito no Blender, que tem de estar instalado."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-20T05:05Z",
+   "updated_at": "2026-12-20T05:05Z",
+   "screenshot_sha": "0e43f688de629f65",
+   "thumb": "ed3d_age_it.webp"
+  },
+  {
+   "id": "wrap",
+   "version": "1.4",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_wrap.py",
+   "sha256": "3395f7fcbd67183f91f36a208b6758a0be4b2709c4f8256aa2c56baacb91139f",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -1533,19 +2129,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T08:24Z",
-   "screenshot_sha": "cec68df5dc397731",
+   "updated_at": "2026-12-09T23:43Z",
+   "screenshot_sha": "b92f0c2aed2d47d2",
    "thumb": "wrap.webp"
   },
   {
    "id": "print_scaler",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/8a6e32de7cb4cbb3dd76402ebca702ae4e43840d/plugins/3D_Eddys/ed3d_print_scaler.py",
-   "sha256": "1ec4723e54ebd72a17ad6a23a8c5e425c804236b75f227e1a3f249513ecc7f79",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_print_scaler.py",
+   "sha256": "6ee1ce448f0ad71b75f8517bc6c9fa36673c56f3c93585a2ee618b631fd47e5f",
    "ingetrazo": "0.5.11",
    "tags": [
     "fabrication"
@@ -1563,9 +2159,70 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-22T00:04Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "3ac33e01e8388c56",
    "thumb": "print_scaler.webp"
+  },
+  {
+   "id": "ed3d_ladders_stairs",
+   "version": "1.4",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/9cb9b1e1ed3d6a1bdd30ea3653908f892dd8e402/plugins/3D_Eddys/ed3d_ladders_stairs.py",
+   "sha256": "74ab2e2e4f1f0dbec80b85a3946ff7ea225b313cb1a0abdd353fcdfb9bf0668e",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_ladders_stairs.webp",
+   "name": {
+    "es": "Escaleras y andamios 3D",
+    "en": "3D Ladders & Stairs",
+    "pt": "Escadas e andaimes 3D"
+   },
+   "summary": {
+    "es": "Escaleras de mano, escaleras, pasarelas sobre las vías, escaleras de incendios, barandillas y andamios, a cualquier escala. Ajusta el andamio alrededor de su edificio. Muchos salen en piezas planas para imprimir y pegar.",
+    "en": "Ladders, stairs, footbridges over the tracks, fire escapes, handrails and scaffolding, at any scale. Fits scaffolding round your own building. Many come out as flat pieces to print and glue.",
+    "pt": "Escadas de mão, escadas, passagens sobre a linha, escadas de incêndio, corrimões e andaimes, em qualquer escala. Ajusta o andaime à volta do seu edifício. Muitos saem em peças planas para imprimir e colar."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-29T11:24Z",
+   "updated_at": "2026-12-29T11:24Z",
+   "screenshot_sha": "af1b3c2eec6d50f4",
+   "thumb": "ed3d_ladders_stairs.webp"
+  },
+  {
+   "id": "shop_fronts",
+   "version": "1.3",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_shop_fronts.py",
+   "sha256": "5732359f187224dd7749aeda7a58954609cacc3e2c04b6b3e831c1e432bba18a",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "shop_fronts.webp",
+   "name": {
+    "es": "Escaparates 3D",
+    "en": "3D Shop Fronts",
+    "pt": "Montras 3D"
+   },
+   "summary": {
+    "es": "Escaparates de época integrados en tus muros: victorianos, eduardianos, art déco de los años 30, de luna de los años 50 y georgianos con ventana mirador, con zócalos, pilastras, rótulos y vestíbulos retranqueados, listos para imprimir.",
+    "en": "Period shop fronts built into your walls: Victorian, Edwardian, 1930s Art Deco, 1950s plate glass and Georgian bow windows, with stallrisers, pilasters, fascia signs and recessed lobbies, ready to print.",
+    "pt": "Montras de época integradas nas tuas paredes: vitorianas, eduardianas, art déco dos anos 30, de vidro dos anos 50 e georgianas com janela saliente, com rodapés, pilastras, letreiros e átrios recuados, prontas a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-12T04:25Z",
+   "screenshot_sha": "f19ba8b9eabf49c0",
+   "thumb": "shop_fronts.webp"
   },
   {
    "id": "igz_tb_scenes",
@@ -1597,6 +2254,42 @@
    "updated_at": "2026-11-16T05:29Z",
    "screenshot_sha": "d080f21eec3a2bfa",
    "thumb": "igz_tb_scenes.webp"
+  },
+  {
+   "id": "igz_parking",
+   "version": "1.0.0",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-parking",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-parking/releases/download/v1.0.0/igz_parking-1.0.0.zip",
+   "sha256": "810469858fd0845e4794c79429cca86550f25c8e4acbefc88ed7acfcebb29ce8",
+   "ingetrazo": "0.6.6",
+   "screenshot": "igz_parking.png",
+   "tags": [
+    "architecture",
+    "drawing"
+   ],
+   "name": {
+    "es": "Estacionamiento",
+    "en": "Parking Layout",
+    "pt": "Estacionamento"
+   },
+   "summary": {
+    "es": "Dibuja plazas de estacionamiento a lo largo de una línea base marcada con dos clics: ortogonales, inclinadas o paralelas, como líneas o franjas cerradas, en un solo paso de deshacer.",
+    "en": "Draws parking stalls along a baseline you click twice: orthogonal, angled or parallel bays, as line segments or closed marking stripes, in one undo step.",
+    "pt": "Desenha vagas de estacionamento ao longo de uma linha base marcada com dois cliques: ortogonais, inclinadas ou paralelas, em linhas ou faixas fechadas, em um só passo de desfazer."
+   },
+   "description": {
+    "es": "Genera plazas de estacionamiento en la vista de IngeTrazo a partir de una línea base que se marca con dos clics, con vista previa en vivo mientras se mueve el cursor. Acepta plazas ortogonales (90°), inclinadas (30°, 45°, 60°) y paralelas (0° y 180°), y cada plaza se construye siempre como un rectángulo de cuatro ángulos rectos. El espaciado puede ser absoluto (paso exacto, con la sobra al final) o mínimo (reparte la línea base entre las plazas que caben). El dibujo puede ser de líneas o de franjas de marcado cerradas, recuadradas hacia dentro por el espesor configurado. Durante la colocación, Tab invierte el sentido de las plazas, las flechas izquierda y derecha bloquean el eje X o el Y, y Esc cancela. El resultado es un grupo con nombre según sus medidas (por ejemplo, «Plaza 2.5mx5m»), con la numeración de plazas y el total opcionales, y todo entra en el historial en un único paso de deshacer. La barra de herramientas del plugin y el submenú de Extensiones dan acceso al dibujo y a la configuración; los ajustes se guardan en la sesión del usuario.",
+    "en": "Generates parking stalls in the IngeTrazo viewport from a baseline you mark with two clicks, with a live preview while the pointer moves. It supports orthogonal bays (90°), angled bays (30°, 45°, 60°) and parallel bays (0° and 180°), and every stall is built as a rectangle with four square corners. Spacing can be absolute (the exact pitch, any remainder left at the end) or minimum (the baseline is shared out between the stalls that fit). Drawing can be lines or closed marking-stripe faces, inset inwards by the configured thickness. While placing, Tab flips the stall direction, the left and right arrows lock the X or the Y axis, and Esc cancels. The result is a group named after its dimensions (for example, «Stall 2.5mx5m»), with optional stall numbering and a total label, and it all lands in the history as a single undo step. The plugin's toolbar and the Extensions submenu give access to the drawing and to the settings; the configuration is kept in the user's session.",
+    "pt": "Gera vagas de estacionamento na viewport do IngeTrazo a partir de uma linha base marcada com dois cliques, com pré-visualização ao vivo enquanto o cursor se move. Aceita vagas ortogonais (90°), inclinadas (30°, 45°, 60°) e paralelas (0° e 180°), e cada vaga é construída sempre como um retângulo de quatro ângulos retos. O espaçamento pode ser absoluto (passo exato, com a sobra no final) ou mínimo (reparte a linha base entre as vagas que couberem). O desenho pode ser de linhas ou de faixas demarcadoras fechadas, recuadas para dentro pela espessura configurada. Durante o posicionamento, Tab inverte o sentido das vagas, as setas esquerda e direita travam o eixo X ou o Y, e Esc cancela. O resultado é um grupo nomeado pelas dimensões (por exemplo, «Vaga 2.5mx5m»), com numeração das vagas e rótulo de total opcionais, e tudo entra no histórico em um único passo de desfazer. A barra de ferramentas do plugin e o submenu de Extensões dão acesso ao desenho e às configurações; os ajustes ficam guardados na sessão do usuário."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-29T11:21Z",
+   "updated_at": "2026-12-29T11:21Z",
+   "screenshot_sha": "8ba8ce601c009dba",
+   "thumb": "igz_parking.webp"
   },
   {
    "id": "stretch_vertices",
@@ -1631,13 +2324,13 @@
   },
   {
    "id": "scale_converter",
-   "version": "1.8",
+   "version": "1.51",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/e19ac2a013e90f4be632f1c82700efad2891dcc1/plugins/3D_Eddys/ed3d_scale_converter.py",
-   "sha256": "72784158686ec8af265799eaed721cf600670c0fbb114596ae92734d87d94ccd",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/9cb9b1e1ed3d6a1bdd30ea3653908f892dd8e402/plugins/3D_Eddys/ed3d_scale_converter.py",
+   "sha256": "1f340ab5f5f5befe871c906c342514d24bd739c34429c524112e211bbe527f10",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -1655,19 +2348,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-22T23:35Z",
+   "updated_at": "2026-12-29T11:25Z",
    "screenshot_sha": "b087d056d62bc95a",
    "thumb": "scale_converter.webp"
   },
   {
    "id": "brick_block_studio",
-   "version": "2.13",
+   "version": "2.18",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/b70a4c4af18d912674bc895e06b35b4889ac2dd2/plugins/3D_Eddys/ed3d_brick_block_studio.py",
-   "sha256": "3e10f148fdc0bcb5902af2b5c67d64b6df1f28f62888a0e8e9a003363aa0d4bb",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/3183abb31bc08f44b90ea09a19bd679b286e9a7a/plugins/3D_Eddys/ed3d_brick_block_studio.py",
+   "sha256": "d2f60d5163677358e15996b0de6886de42e76971ed99fd3651ecf3d91df5ba1c",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -1686,7 +2379,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-23T11:13Z",
+   "updated_at": "2026-12-26T20:46Z",
    "screenshot_sha": "30b72debad88df1d",
    "thumb": "brick_block_studio.webp"
   },
@@ -1856,14 +2549,52 @@
    "updated_at": "2026-11-16T15:13Z"
   },
   {
+   "id": "igz_frame_overlay",
+   "version": "1.0.0",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-frame-overlay",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-frame-overlay/releases/download/v1.0.0/igz_frame_overlay-v1.0.0.zip",
+   "sha256": "d1015896097b927a68622af2537c9937ee56e832899530497600451c9a06653c",
+   "ingetrazo": "0.6.3.2",
+   "tags": [
+    "drawing",
+    "import-export",
+    "rendering",
+    "productivity"
+   ],
+   "screenshot": "igz_frame_overlay.png",
+   "name": {
+    "es": "Frame Overlay · Encuadre y exportación",
+    "en": "Frame Overlay · Framing and export",
+    "pt": "Frame Overlay · Enquadramento e exportação"
+   },
+   "summary": {
+    "es": "Guías de proporción y resolución en vivo sobre el visor, escenas guardadas por modelo con recuperación de cámara y exportación limpia de recortes en PNG o JPG.",
+    "en": "Live aspect-ratio and resolution guides over the viewport, per-model saved scenes with camera recall, and clean PNG or JPG crop export without overlays.",
+    "pt": "Guias de proporção e resolução ao vivo sobre a viewport, cenas salvas por modelo com retorno da câmera e exportação limpa de recortes em PNG ou JPG."
+   },
+   "description": {
+    "es": "Frame Overlay dibuja un marco de proporción ajustable sobre el visor de IngeTrazo: preajustes de resolución de HD a 8K, ultrapanorámica, cine, emisión, impresión y redes sociales, dimensiones personalizadas, modos ajustar / rellenar / escala, opacidad de la máscara, color del borde, guías de tercios e indicador de resolución en pantalla. El encuadre y el estado de la cámara se guardan como escenas con nombre por modelo y se recuperan con un clic, y se pueden sincronizar los nombres de las escenas nativas. Exportar recorte escribe la zona encuadrada en PNG o JPG, con opción de redimensionar a los píxeles exactos, ocultando el overlay y otros widgets del visor (como NavCube) para que la imagen salga limpia. Los iconos siguen el tema claro u oscuro y el panel está traducido al inglés, portugués, español, italiano, francés, alemán y chino.",
+    "en": "Frame Overlay draws an adjustable aspect-ratio frame over the IngeTrazo viewport: resolution presets from HD to 8K, ultrawide, cinema, broadcast, print and social formats, custom dimensions, fit / fill / scale modes, mask opacity, border colour, rule-of-thirds guides and an on-screen resolution badge. Framing and camera state are saved as named scenes per model and recalled with one click, and the model's native scene names can be synced. Export crop writes the framed region as PNG or JPG, optionally resized to the exact pixel dimensions, hiding the overlay and other viewport widgets (such as NavCube) so the image comes out clean. Icons follow the light or dark theme and the panel is translated into English, Portuguese, Spanish, Italian, French, German and Chinese.",
+    "pt": "O Frame Overlay desenha um quadro de proporção ajustável sobre a viewport do IngeTrazo: predefinições de resolução de HD a 8K, ultrawide, cinema, broadcast, impressão e redes sociais, dimensões personalizadas, modos ajustar / preencher / escala, opacidade da máscara, cor da borda, guias dos terços e indicador de resolução na tela. O enquadramento e o estado da câmera são salvos como cenas nomeadas por modelo e recuperados com um clique, e os nomes das cenas nativas podem ser sincronizados. Exportar recorte grava a área enquadrada em PNG ou JPG, com opção de redimensionar para os pixels exatos, ocultando o overlay e outros widgets da viewport (como o NavCube) para a imagem sair limpa. Os ícones seguem o tema claro ou escuro e o painel está traduzido para inglês, português, espanhol, italiano, francês, alemão e chinês."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-01T20:47Z",
+   "updated_at": "2026-12-01T20:47Z",
+   "screenshot_sha": "567e699ea317640b",
+   "thumb": "igz_frame_overlay.webp"
+  },
+  {
    "id": "blend",
-   "version": "1.1",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_blend.py",
-   "sha256": "ae6191af7ebf0fc83aba03d9e3a0329cb5f832044efcbd203b1b753d2fcd2f44",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_blend.py",
+   "sha256": "554fa010078a23b9d1a9eb7fadb3f55226419f94bf4e8e0e488e46d2108bca7d",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -1882,9 +2613,36 @@
    },
    "reviewed": false,
    "added_at": "2026-11-12T15:21Z",
-   "updated_at": "2026-11-19T20:38Z",
+   "updated_at": "2026-12-09T23:41Z",
    "screenshot_sha": "a8845d282fb397e5",
    "thumb": "blend.webp"
+  },
+  {
+   "id": "game_play",
+   "version": "1.0.1",
+   "author": "aashishzharbade-arch",
+   "author_url": "https://github.com/aashishzharbade-arch",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/aashishzharbade-arch/ingetrazo-extensions",
+   "download": "https://github.com/aashishzharbade-arch/ingetrazo-extensions/releases/download/game_play-v1.0.1/Game-Play-1.0.1-catalog.zip",
+   "sha256": "fbe1f01870fbe413d2cc43423b2827aae9722e0fb96ccd65d785c1afe6dc4e27",
+   "ingetrazo": "0.6.3.2",
+   "tags": [
+    "architecture",
+    "productivity"
+   ],
+   "screenshot": "game_play.png",
+   "name": {
+    "en": "Game Play"
+   },
+   "summary": {
+    "en": "Explore the open model with an animated character, third-person camera and minimap."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-27T10:24Z",
+   "updated_at": "2026-11-27T10:24Z",
+   "screenshot_sha": "73d8b99e65279945",
+   "thumb": "game_play.webp"
   },
   {
    "id": "go_factory_generator",
@@ -1952,6 +2710,37 @@
    "thumb": "go_shx_stroke_text.webp"
   },
   {
+   "id": "ed3d_farm_industrial",
+   "version": "1.5",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2f216007e7d47fd6cc2c32fb5c1e4d67649ec004/plugins/3D_Eddys/ed3d_farm_industrial.py",
+   "sha256": "9aa11ba9f7a80dfb44b26e149ed26265a901e4b4cd1b7223658c1b4a1740ae2b",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_farm_industrial.webp",
+   "name": {
+    "es": "Granjas e industria 3D",
+    "en": "3D Farm & Industrial",
+    "pt": "Quintas e indústria 3D"
+   },
+   "summary": {
+    "es": "Graneros holandeses, cobertizos, naves Nissen, tejados en diente de sierra y naves industriales, con rejillas y ventanas transparentes, puertas sueltas y cada pieza plana para imprimir.",
+    "en": "Dutch barns, cart sheds, lean-tos, Nissen huts, north-light sheds and factory units, with see-through louvres and windows, separate doors and every piece flat for printing.",
+    "pt": "Celeiros holandeses, alpendres, cabanas Nissen, telhados em dente de serra e pavilhões industriais, com grelhas e janelas transparentes, portas soltas e cada peça plana para imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-21T15:57Z",
+   "screenshot_sha": "0431fa7a80cc3faa",
+   "thumb": "ed3d_farm_industrial.webp"
+  },
+  {
    "id": "gumball",
    "version": "1.3.2",
    "author": "seghier",
@@ -2016,6 +2805,43 @@
    "thumb": "align_tool.webp"
   },
   {
+   "id": "hidraulica",
+   "version": "3.11",
+   "author": "Alexandre Monteiro Silva",
+   "author_url": "https://github.com/lexmonteiroGM",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/lexmonteiroGM/ingetrazo-hidraulica",
+   "download": "https://raw.githubusercontent.com/lexmonteiroGM/ingetrazo-hidraulica/v3.11/src/hidraulica.py",
+   "sha256": "9d253a57c63af54883ae987bf947c92474221cd92d848cc4c1acca590f850fca",
+   "ingetrazo": "0.6.4.2",
+   "tags": [
+    "architecture",
+    "bim",
+    "structures"
+   ],
+   "screenshot": "hidraulica.webp",
+   "name": {
+    "pt": "Hidráulica · tubulação BIM",
+    "es": "Hidráulica · tubería BIM",
+    "en": "Hydraulics · BIM piping"
+   },
+   "summary": {
+    "pt": "Água fria, quente, esgoto e pluvial com conexões detectadas pelos ângulos do eixo, 130 peças com cotas de fabricante, caixas sifonadas, IFC e lista de materiais com orçamento.",
+    "es": "Agua fría, caliente, desagüe y pluvial con conexiones detectadas por los ángulos del eje, 130 piezas con cotas de fabricante, cajas sifónicas, IFC y medición con presupuesto.",
+    "en": "Cold water, hot water, drainage and rainwater with fittings detected from the axis angles, 130 parts with manufacturer dimensions, floor drains, IFC and a bill of materials with costing."
+   },
+   "description": {
+    "pt": "Água fria, água quente, esgoto e pluvial desenhados como o arquiteto pensa: você traça o eixo do tubo, e a extensão cuida do resto.\n\nO eixo é o dado; a malha é descartável. Cada ramal guarda o caminho, a bitola por trecho e o sistema, então mudar o DN no meio do ramal gera sozinho a redução certa, e bifurcar com bitola diferente gera Y ou tê com redução — sem redesenhar nada.\n\nAs conexões são detectadas pelos ângulos do eixo, não por preferência: o par de arestas mais colinear é o trecho que passa, e a que sobra é o ramo — a ~90° vira tê, a ~45° vira Y. Junta que não fecha por bitola aparece numa fila para você resolver com um clique, e nada vira peça sem sua confirmação. 130 peças com cotas de fabricante, sólidos ocos e fechados, na bitola que existir no catálogo.\n\nOs avisos das NBR 5626, 8160 e 5688 são informativos, nunca bloqueantes: a extensão sugere, o arquiteto decide.\n\nCaixas sifonadas, caixas de gordura, tampas e ralos já vêm dentro da extensão, com a cobertura certa para o tamanho do corpo.\n\nFecha num orçamento de verdade: lista de materiais em HTML e PDF, tubo por DN, peça por tipo, terminal por tipo — e a origem de cada preço declarada (SINAPI, cotação do seu escritório ou estimativa, nunca disfarçada). O CSV de cotação sai, é preenchido no escritório e volta para o HTML, reimportando o mesmo arquivo.\n\nInterface em português, espanhol e inglês. Cada mudança no modelo desfaz num só Ctrl+Z.\n\nVídeo de apresentação: https://youtu.be/zwW0FgguXew",
+    "es": "Agua fría, agua caliente, desagüe y pluvial dibujados como el arquitecto piensa: tú trazas el eje del tubo y la extensión se encarga del resto.\n\nEl eje es el dato; la malla es desechable. Cada ramal guarda el recorrido, el diámetro por tramo y el sistema, así que cambiar el DN en medio del ramal genera solo la reducción correcta, y bifurcar con diámetro distinto genera Y o te con reducción — sin volver a dibujar nada.\n\nLas uniones se detectan por los ángulos del eje, no por preferencia: el par de aristas más colineal es el tramo que pasa, y la que sobra es el ramal — a ~90° es te, a ~45° es Y. La unión que no cierra por diámetro aparece en una lista para resolver con un clic, y nada se convierte en pieza sin tu confirmación. 130 piezas con cotas de fabricante, sólidos huecos y cerrados, en el diámetro que exista en el catálogo.\n\nLos avisos de las NBR 5626, 8160 y 5688 son informativos, nunca bloqueantes: la extensión sugiere, el arquitecto decide.\n\nCajas sifónicas, cajas de grasas, tapas y desagües vienen dentro de la extensión, con la cobertura correcta para el tamaño del cuerpo.\n\nTermina en un presupuesto de verdad: lista de materiales en HTML y PDF, tubo por DN, pieza por tipo, terminal por tipo — y la procedencia de cada precio declarada (SINAPI, cotización de tu oficina o estimación, nunca disfrazada). El CSV de cotización sale, se llena en la oficina y vuelve al HTML, reimportando el mismo archivo.\n\nInterfaz en portugués, español e inglés. Cada cambio en el modelo se deshace con un solo Ctrl+Z.\n\nVídeo de presentación: https://youtu.be/zwW0FgguXew",
+    "en": "Cold water, hot water, drainage and rainwater drawn the way an architect thinks: you trace the pipe axis, and the extension takes care of the rest.\n\nThe axis is the data; the mesh is disposable. Every branch keeps its path, its diameter per segment and its system, so changing the DN midway generates the right reducer on its own, and branching with a different diameter generates a Y or a tee with reduction — no redrawing.\n\nFittings are detected from the axis angles, not from a preference: the most collinear pair of edges is the run, and the one left over is the branch — around 90° becomes a tee, around 45° a Y. A joint that does not close by diameter shows up in a queue you resolve with one click, and nothing becomes a part without your confirmation. 130 parts with manufacturer dimensions, hollow and closed solids, in whatever diameter exists in the catalogue.\n\nThe NBR 5626, 8160 and 5688 warnings are informative, never blocking: the extension suggests, the architect decides.\n\nFloor drains, grease traps, covers and gratings ship inside the extension, with the right cover for each body size.\n\nIt ends in a real cost estimate: bill of materials in HTML and PDF, pipe by DN, fitting by type, terminal by type — with the origin of every price declared (SINAPI, your office quote or an estimate, never disguised). The quote CSV comes out, is filled in at the office and goes back into the HTML, reimporting the same file.\n\nInterface in Portuguese, Spanish and English. Every change to the model undoes with a single Ctrl+Z.\n\nPresentation video: https://youtu.be/zwW0FgguXew"
+   },
+   "reviewed": false,
+   "added_at": "2026-12-12T04:29Z",
+   "updated_at": "2026-12-18T16:35Z",
+   "screenshot_sha": "c73d2bfa226d7e00",
+   "thumb": "hidraulica.webp"
+  },
+  {
    "id": "camera_history",
    "version": "0.11",
    "author": "vonkozy",
@@ -2045,13 +2871,13 @@
   },
   {
    "id": "ed3d_openings",
-   "version": "1.6",
+   "version": "1.11",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/8401a0927e397fcff04b5b6f4bafc0c19a5d2cde/plugins/3D_Eddys/ed3d_openings.py",
-   "sha256": "b48f79c8a79edf8b25d26f5feafb12e5c762072685fdbd3020e8d45a705b6dac",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_openings.py",
+   "sha256": "40f8a626181fe2f959f585cafb3c1d7bdfe973e94173fdfb75240dc3dea88591",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -2070,19 +2896,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T15:08Z",
-   "updated_at": "2026-11-22T21:23Z",
-   "screenshot_sha": "dad6cee690d36cbe",
+   "updated_at": "2026-12-16T16:04Z",
+   "screenshot_sha": "73a14c9884cb5074",
    "thumb": "ed3d_openings.webp"
   },
   {
    "id": "better_icons",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/c436a2412fef61edac7c70cc2a0f152d4c97acee/plugins/3D_Eddys/ed3d_better_icons.py",
-   "sha256": "1706f8d2dd6688febd59372761cba7236ac22b45d2325aa984b3db20a25c7380",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_better_icons.py",
+   "sha256": "2757b7715120405882d6fb44395ac3f8f680ea8c4a3784948b8bd4aa7da8ab31",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -2100,8 +2926,8 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:47Z",
-   "updated_at": "2026-11-21T16:05Z",
-   "screenshot_sha": "d82922117731e5c5",
+   "updated_at": "2026-12-09T23:41Z",
+   "screenshot_sha": "f9fcc87012b833a9",
    "thumb": "better_icons.webp"
   },
   {
@@ -2300,6 +3126,37 @@
    "updated_at": "2026-11-22T08:02Z",
    "screenshot_sha": "9cb51d8a1baf1f61",
    "thumb": "print3d.webp"
+  },
+  {
+   "id": "ed3d_industrial_pipework",
+   "version": "2.6",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_industrial_pipework.py",
+   "sha256": "5877e9262bd25ea549bd4b1df5d0fac8f0145974d5c9c5e9d7c59b5c0439dd70",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_industrial_pipework.webp",
+   "name": {
+    "es": "Industria y patio 3D",
+    "en": "3D Industrial & Yard",
+    "pt": "Indústria e pátio 3D"
+   },
+   "summary": {
+    "es": "Tuberías a lo largo de una línea con válvulas, bridas y bombas, calderas y más de 90 piezas de taller, patio y gasolinera. Añada piezas de componentes de IngeTrazo o sus propios modelos STL.",
+    "en": "Pipe runs along a line with valves, flanges and pumps, boilers and over 90 workshop, yard and forecourt parts. Add parts from IngeTrazo's components or your own STL models.",
+    "pt": "Tubagens ao longo de uma linha com válvulas, flanges e bombas, caldeiras e mais de 90 peças de oficina, pátio e posto. Junte peças dos componentes do IngeTrazo ou os seus modelos STL."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:35Z",
+   "updated_at": "2026-12-18T16:35Z",
+   "screenshot_sha": "0a561d295dc56617",
+   "thumb": "ed3d_industrial_pipework.webp"
   },
   {
    "id": "ingefloor",
@@ -2618,6 +3475,36 @@
    "thumb": "ja_units_v2.webp"
   },
   {
+   "id": "card_kit",
+   "version": "1.1",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_card_kit.py",
+   "sha256": "cb417799a900a749e3b0b9f2d7525db14365f067ff0b6751268538423ce13ed4",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "card_kit.webp",
+   "name": {
+    "es": "Kit de cartulina 3D",
+    "en": "3D Card Kit",
+    "pt": "Kit de cartão 3D"
+   },
+   "summary": {
+    "es": "Convierte un edificio 3D en un kit de cartulina para imprimir en papel: cada pared, faldón y chimenea desplegados con pestañas de pegado, a cualquier escala.",
+    "en": "Turn a 3D building into a card kit you print on paper: every wall, roof slope and chimney laid out flat with glue tabs, at any scale.",
+    "pt": "Transforma um edifício 3D num kit de cartão para imprimir em papel: cada parede, água do telhado e chaminé planificadas com abas de colagem, em qualquer escala."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-09T23:41Z",
+   "screenshot_sha": "f06ca1a2b3da682c",
+   "thumb": "card_kit.webp"
+  },
+  {
    "id": "ingetrazo_kitchen_maker",
    "version": "1.1.0",
    "author": "aashishzharbade-arch",
@@ -2648,13 +3535,13 @@
   },
   {
    "id": "cleaning",
-   "version": "0.1.2",
+   "version": "0.1.3",
    "author": "G. Andreotti",
    "author_url": "https://github.com/joejivaros",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/joejivaros/Plugin",
-   "download": "https://github.com/joejivaros/Plugin/releases/download/cleaning-v0.1.2/cleaning-v0.1.2.zip",
-   "sha256": "fb3c939e8dd38926d69954354be86672664a4270d5382fcfd0d61dfe586b10c2",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/cleaning-v0.1.3/cleaning-v0.1.3.zip",
+   "sha256": "21fd560002249e372de1a4a47145f702200dffc7193f8119f58b1d82833b08fe",
    "ingetrazo": "0.5.9",
    "tags": [
     "productivity",
@@ -2673,7 +3560,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-21T20:30Z",
-   "updated_at": "2026-10-26T19:18Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "32b2cd29eb437c01",
    "thumb": "cleaning.webp"
   },
@@ -2710,14 +3597,14 @@
   },
   {
    "id": "cutlist",
-   "version": "0.2.5",
+   "version": "0.2.8",
    "author": "Ronaldo Alves",
    "author_url": "https://github.com/ronaldogalves",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/ronaldogalves/cutlist-ingetrazo",
-   "download": "https://github.com/ronaldogalves/cutlist-ingetrazo/releases/download/v0.2.5/cutlist-0.2.5.zip",
-   "sha256": "f47e7d6854a9ebcb92ae38da93cb57bff15831c963c514d8a706cb3a86495013",
-   "ingetrazo": "0.6.3.2",
+   "download": "https://github.com/ronaldogalves/cutlist-ingetrazo/releases/download/v0.2.8/cutlist-0.2.8.zip",
+   "sha256": "0387f478832a446e9a107db6d3020119d9c00c938503f31cf33f5ae4ff51f9dd",
+   "ingetrazo": "0.6.4.2",
    "tags": [
     "fabrication",
     "import-export"
@@ -2735,7 +3622,7 @@
    },
    "reviewed": false,
    "added_at": "2026-10-21T20:31Z",
-   "updated_at": "2026-11-26T22:21Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "8a775ff373a603f0",
    "thumb": "cutlist.webp"
   },
@@ -2772,13 +3659,13 @@
   },
   {
    "id": "timeline",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_timeline.py",
-   "sha256": "9d17c08de1f7de75ff3c24c04ff0554838387d73393b4ab83b714fee9cdb7174",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_timeline.py",
+   "sha256": "2e958f604b5a03672e07f627512dfd0882944d7d2465b86d4bf9f180b9001e91",
    "ingetrazo": "0.5.11",
    "tags": [
     "productivity"
@@ -2796,38 +3683,38 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T13:09Z",
-   "updated_at": "2026-11-19T20:54Z",
+   "updated_at": "2026-12-09T23:43Z",
    "screenshot_sha": "22d89cfcd981d963",
    "thumb": "timeline.webp"
   },
   {
    "id": "station_canopies",
-   "version": "1.3",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_station_canopies.py",
-   "sha256": "9a03fcc3ad63140a30b34dad914c18167093a51b30929ef87190954107009199",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_station_canopies.py",
+   "sha256": "28110254a3c230eff398d0d5c2561572959ffabe7ef4b63efb8c3a47f107b7fe",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
    ],
    "screenshot": "station_canopies.webp",
    "name": {
-    "es": "Marquesinas de estación 3D",
-    "en": "3D Station Canopies",
-    "pt": "Coberturas de estação 3D"
+    "es": "Marquesinas 3D",
+    "en": "3D Canopies",
+    "pt": "Coberturas 3D"
    },
    "summary": {
-    "es": "Marquesinas de andén ferroviario (adosadas, de isla y en diente de sierra) sobre columnas de fundición o postes de madera, con lambrequines decorados.",
-    "en": "Railway platform canopies (lean-to, island and ridge and furrow) on cast-iron columns or timber posts, with dagger, rounded or fleur valancing.",
-    "pt": "Coberturas de plataforma ferroviária (encostadas, de ilha e em dente de serra) sobre colunas de ferro fundido ou postes de madeira, com sanefas decoradas."
+    "es": "Marquesinas, porches, refugios y quioscos para cualquier edificio (adosadas, de isla, en diente de sierra y de tejado campana) sobre columnas de fundición, dóricas, postes de madera o pilares de ladrillo, con lambrequines decorados.",
+    "en": "Canopies, verandas, shelters and kiosks for any building (lean-to, umbrella, ridge and furrow and bell-cast) on cast-iron, Doric, timber or brick columns, with decorative valancing.",
+    "pt": "Coberturas, alpendres, abrigos e quiosques para qualquer edifício (encostadas, de ilha, em dente de serra e com telhado em sino) sobre colunas de ferro fundido, dóricas, postes de madeira ou pilares de tijolo, com sanefas decoradas."
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:48Z",
-   "updated_at": "2026-11-19T20:53Z",
-   "screenshot_sha": "77d4bd086d94725b",
+   "updated_at": "2026-12-09T23:43Z",
+   "screenshot_sha": "a55c71e283f7f2aa",
    "thumb": "station_canopies.webp"
   },
   {
@@ -2924,6 +3811,36 @@
    "thumb": "igz_modify3d.webp"
   },
   {
+   "id": "show_hide",
+   "version": "2.28",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/3183abb31bc08f44b90ea09a19bd679b286e9a7a/plugins/3D_Eddys/ed3d_show_hide.py",
+   "sha256": "b1a1fd9a0ce615ad206bdd338189beee49cb7a4af90ffcc98515a104cdf12cb5",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "productivity"
+   ],
+   "screenshot": "show_hide.webp",
+   "name": {
+    "es": "Mostrar / ocultar 3D",
+    "en": "3D Show / Hide",
+    "pt": "Mostrar / ocultar 3D"
+   },
+   "summary": {
+    "es": "Una ventana pequeña con pestañas para mostrar u ocultar de un clic las partes de tu edificio: muros, suelos, ventanas, puertas, escaparates, tejado, tejas, estructura, chimeneas y canalones, planta por planta.",
+    "en": "One small window with tabs to show or hide the parts of your building in one click: walls, floors, windows, doors, shop fronts, roof, tiles, frame, chimneys and gutters, floor by floor.",
+    "pt": "Uma pequena janela com separadores para mostrar ou ocultar com um clique as partes do teu edifício: paredes, pisos, janelas, portas, montras, telhado, telhas, estrutura, chaminés e caleiras, piso a piso."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-26T20:46Z",
+   "screenshot_sha": "54961764059130ed",
+   "thumb": "show_hide.webp"
+  },
+  {
    "id": "motion",
    "version": "0.10.2",
    "author": "Nicolas Marc",
@@ -2956,6 +3873,70 @@
    "thumb": "motion.webp"
   },
   {
+   "id": "igz_moverot",
+   "version": "1.0.0",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-moverot",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-moverot/releases/download/v1.0.0/igz_moverot-v1.0.0.zip",
+   "sha256": "1e179a3000f90b1e580df5e43d33908082bc9de21d45c72c10acce1815e15304",
+   "ingetrazo": "0.6.4",
+   "tags": [
+    "productivity"
+   ],
+   "screenshot": "igz_moverot.png",
+   "name": {
+    "es": "Mover y rotar",
+    "en": "Move Rotate",
+    "pt": "Mover e rotar"
+   },
+   "summary": {
+    "es": "Movimiento direccional de precisión, duplicación, deslizamiento por eje, caída vertical y rotación rígida por cuaterniones para uno o varios grupos, cada acción como un paso de deshacer nativo.",
+    "en": "Precision directional move, duplication, axis slide, vertical drop and rigid quaternion rotation for one or many selected groups and components, each action a native undo step.",
+    "pt": "Movimentação direcional de precisão, duplicação, deslizamento por eixo, queda vertical e rotação rígida por quatérnios para um ou vários grupos, cada ação como um passo de desfazer nativo."
+   },
+   "description": {
+    "en": "A floating, non-modal dialog for IngeTrazo that moves, duplicates, slides and drops one or many selected groups or component instances along X, Y and Z, and rotates them rigidly about X, Y or Z.\n\n- 8-way planar and vertical nudge by a custom step (Dist), plus the diagonals NW/NE/SW/SE.\n- Duplicate on move with Ctrl; slide strictly along an axis with Shift.\n- Move the whole selection so its combined bounding-box minimum lands on (0, 0, 0), or drop each group onto Z = 0.\n- CCW/CW rotation by a custom angle (Deg) around each group's bounding-box centre, random rotation within [-Deg, +Deg], and a Reset that restores orientation with the inverse quaternion.\n- Multi-selection is preserved via CompoundCommand; every operation is one native Undo/Redo step.\n- Optional keyboard arrow capture (arrow keys, PgUp/PgDn) with Ctrl (copy) and Shift (slide); Esc returns focus to the viewport.\n- Remembers toolbar position/visibility and the Dist/Deg/axis values via QSettings; themed SVG icons and localized strings (en, pt-BR, es, de, fr, it, zh)."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:32Z",
+   "updated_at": "2026-12-06T20:32Z",
+   "screenshot_sha": "47a1cfca14a9a0fd",
+   "thumb": "igz_moverot.webp"
+  },
+  {
+   "id": "ed3d_furniture",
+   "version": "2.0",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_furniture.py",
+   "sha256": "9fe35ebe6f2c9fb0154c1df6d649d108c446faf10b0adde6da38fbe6f3ee3ff9",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_furniture.webp",
+   "name": {
+    "es": "Muebles y accesorios 3D",
+    "en": "3D Furniture & Fittings",
+    "pt": "Mobiliário e acessórios 3D"
+   },
+   "summary": {
+    "es": "Sillas, mesas, relojes, cabinas telefónicas, buzones, inodoros y menaje para casa, estación y calle, a cualquier escala. Guárdelos en sus componentes o añada sus propios modelos STL.",
+    "en": "Chairs, tables, clocks, phone boxes, post boxes, toilets and kitchen things for the house, station and street, any scale. Save them to your components or add your own STL models.",
+    "pt": "Cadeiras, mesas, relógios, cabines telefónicas, marcos do correio, sanitários e loiça para casa, estação e rua, qualquer escala. Guarde-os nos componentes ou junte os seus modelos STL."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:35Z",
+   "updated_at": "2026-12-18T16:35Z",
+   "screenshot_sha": "9e0df1286386085a",
+   "thumb": "ed3d_furniture.webp"
+  },
+  {
    "id": "ingetrazo_multiview",
    "version": "1.0.6",
    "author": "aashishzharbade-arch",
@@ -2981,6 +3962,36 @@
    "updated_at": "2026-10-29T15:42Z",
    "screenshot_sha": "f839bc7e7cb68a64",
    "thumb": "ingetrazo_multiview.webp"
+  },
+  {
+   "id": "realistic_wall",
+   "version": "5.4",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/bc319657ed94469446171258ebd1b146400347e3/plugins/3D_Eddys/ed3d_realistic_wall.py",
+   "sha256": "44a8fc4c92a6dad6d278ec44dfb5b3b5167752d85df18834f4a746628bad83f9",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "realistic_wall.webp",
+   "name": {
+    "es": "Muro realista 3D (requiere Blender)",
+    "en": "3D Realistic Wall (needs Blender)",
+    "pt": "Parede realista 3D (requer Blender)"
+   },
+   "summary": {
+    "es": "Talla una cara real de piedra o ladrillo en tus muros a partir de una foto, lista para imprimir. La talla se hace en Blender, que debe estar instalado. «Get wall pictures online» descarga texturas gratis de Poly Haven.",
+    "en": "Carve a real stone or brick face into your walls from a wall picture, ready to print. The carving is done in Blender, which must be installed. 'Get wall pictures online' downloads free textures from Poly Haven.",
+    "pt": "Esculpe uma face real de pedra ou tijolo nas tuas paredes a partir de uma imagem, pronta a imprimir. É feita no Blender, que tem de estar instalado. «Get wall pictures online» descarrega texturas grátis do Poly Haven."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-01T20:48Z",
+   "updated_at": "2026-12-18T16:35Z",
+   "screenshot_sha": "30c198b720f665c2",
+   "thumb": "realistic_wall.webp"
   },
   {
    "id": "walls_tool",
@@ -3048,16 +4059,18 @@
   },
   {
    "id": "myhouse",
-   "version": "1.4",
+   "version": "1.6",
    "author": "Dario Ilardi",
    "author_url": "https://github.com/darioila",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/darioila/myHouse",
-   "download": "https://github.com/darioila/myHouse/releases/download/v1.4/myhouse.zip",
-   "sha256": "4866ec04776a12bc57a72c504b757f02d81e28e11d1ebf00e4c99c7bdf2ca3d8",
+   "download": "https://github.com/darioila/myHouse/releases/download/v1.6/myhouse.zip",
+   "sha256": "5c6212a307e39e893a212a2bcd4c0eec9ea7e36c3bc43ed861857bea791357cd",
    "ingetrazo": "0.5.11",
    "tags": [
-    "architecture"
+    "architecture",
+    "terrain",
+    "bim"
    ],
    "screenshot": "myhouse.png",
    "name": {
@@ -3065,14 +4078,73 @@
     "en": "MyHouse"
    },
    "summary": {
-    "es": "Herramientas de modelado arquitectónico para IngeTrazo: muros, puertas, ventanas, escaleras, rampas, losas, techos, vigas, columnas y barandas en una barra propia.",
-    "en": "Architectural modeling tools for IngeTrazo: walls, doors, windows, stairs, ramps, floor slabs, roofs, beams, columns, and railings, all in a dedicated toolbar."
+    "es": "Herramientas de modelado arquitectónico: plantas, datos IFC, muros, losas, puertas, ventanas, escaleras, rampas, techos, vigas, columnas, barandillas, terreno (excavaciones, terrazas, carreteras) y niveles de elevación reales.",
+    "en": "Architectural modeling tools: story settings, schedules, IFC data, walls, slabs, doors, windows, stairs, ramps, roofs, beams, columns, arches, railings, foundations, terrain (excavations, terracing, roads) and real elevation levels."
    },
    "reviewed": false,
    "added_at": "2026-11-08T15:13Z",
-   "updated_at": "2026-11-24T01:01Z",
+   "updated_at": "2026-12-06T20:32Z",
    "screenshot_sha": "acc5bce760bbbfb9",
    "thumb": "myhouse.webp"
+  },
+  {
+   "id": "igz_navcube",
+   "version": "1.1.1",
+   "author": "Ezequiel M. Rezende",
+   "author_url": "https://github.com/em-rezende",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/em-rezende/Ingetrazo-igz-navcube",
+   "download": "https://github.com/em-rezende/Ingetrazo-igz-navcube/releases/download/v1.1.1/igz_navcube-v1.1.1.zip",
+   "sha256": "0806565a7b92070782e5f41983126910f7979708525854de9293ed032b0a5fd2",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "drawing",
+    "productivity"
+   ],
+   "screenshot": "igz_navcube.png",
+   "name": {
+    "es": "NavCube · Cubo de navegación",
+    "en": "NavCube · Navigation cube",
+    "pt": "NavCube · Cubo de navegação"
+   },
+   "summary": {
+    "es": "Cubo de navegación 3D interactivo: pulsa caras, aristas o esquinas para encuadrar vistas, arrastra la brújula para girar en Z, flechas de órbita, inicio, perspectiva/paralela, estilos visuales y ajustes en vivo.",
+    "en": "Interactive CAD-style navigation cube: click faces, edges or corners to snap views, drag the compass to yaw, orbit arrows, Home, perspective/parallel, visual styles and live settings.",
+    "pt": "Cubo de navegação 3D interativo: clique em faces, arestas ou vértices para enquadrar vistas, arraste a bússola para girar em Z, setas de órbita, início, perspectiva/paralela, estilos visuais e ajustes ao vivo."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-27T17:33Z",
+   "updated_at": "2026-12-27T06:27Z",
+   "screenshot_sha": "f885f0ae7063a98c",
+   "thumb": "igz_navcube.webp"
+  },
+  {
+   "id": "gamepad_nav",
+   "version": "0.2.0",
+   "author": "G. Andreotti",
+   "author_url": "https://github.com/joejivaros",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/joejivaros/Plugin",
+   "download": "https://github.com/joejivaros/Plugin/releases/download/gamepad_nav-v0.2.0/gamepad_nav-v0.2.0.zip",
+   "sha256": "cc0f7512a8261d6dfc24de2c78ab8f070e93f0c1c3c326b3fa37e23729fb27e1",
+   "ingetrazo": "0.6.5.1",
+   "tags": [
+    "productivity",
+    "architecture"
+   ],
+   "name": {
+    "en": "Gamepad Navigation",
+    "es": "Navegación con mando",
+    "pt": "Navegação com controle"
+   },
+   "summary": {
+    "en": "Walk through the model, look around, orbit and step through the scenes with a game controller (PS4 or Xbox-type) on Windows, Linux and macOS, with walls and stairs as in Walk.",
+    "es": "Recorra el modelo, mire alrededor, orbite y pase de una escena a otra con un mando de juego (PS4 o tipo Xbox) en Windows, Linux y macOS, con paredes y escaleras como en Caminar.",
+    "pt": "Percorra o modelo, olhe ao redor, orbite e passe pelas cenas com um controle de jogo (PS4 ou tipo Xbox) no Windows, Linux e macOS, com paredes e escadas como em Caminhar."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:34Z",
+   "updated_at": "2026-12-18T16:34Z"
   },
   {
    "id": "mac_trackpad_navigation",
@@ -3107,13 +4179,13 @@
   },
   {
    "id": "newton",
-   "version": "0.16.0",
+   "version": "0.17.0",
    "author": "Tristan Cebulla",
    "author_url": "https://github.com/d1rty-pixel",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/d1rty-pixel/ingetrazo-newton",
-   "download": "https://github.com/d1rty-pixel/ingetrazo-newton/releases/download/v0.16.0/newton-0.16.0.zip",
-   "sha256": "e5c4ce59243d90ae4b29d8f76f7ce60b113f53cabf45cc8acf9eadac61fb4262",
+   "download": "https://github.com/d1rty-pixel/ingetrazo-newton/releases/download/v0.17.0/newton-0.17.0.zip",
+   "sha256": "7b2dff2fe4d5442f898711f70ae0162d06cf0631b7e39b20ecdaec0e4c1f26a4",
    "ingetrazo": "0.6.0",
    "tags": [
     "analysis",
@@ -3136,7 +4208,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-08T12:46Z",
-   "updated_at": "2026-11-12T15:21Z",
+   "updated_at": "2026-12-09T23:40Z",
    "screenshot_sha": "d908a0c7b7fc43a3",
    "thumb": "newton.webp"
   },
@@ -3343,6 +4415,33 @@
    "thumb": "phasing_animator.webp"
   },
   {
+   "id": "gradient_paint",
+   "version": "1.2",
+   "author": "Arthur de Nobrega",
+   "author_url": "https://github.com/arthurarquitetoamb",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/arthurarquitetoamb/extension-ingetrazo-gradient-paint",
+   "download": "https://raw.githubusercontent.com/arthurarquitetoamb/extension-ingetrazo-gradient-paint/1.2/gradient_paint.py",
+   "sha256": "56238e7a39489fedabf45dd02553412c99b7ed3695338431b723f508b0e7129d",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "rendering"
+   ],
+   "name": {
+    "es": "Pintura degradada",
+    "en": "Gradient paint",
+    "pt": "Pintura com gradiente"
+   },
+   "summary": {
+    "es": "Pintura de superficies con degradado.",
+    "en": "Gradient surface paint.",
+    "pt": "Pintura de superficies com gradiente."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-29T21:02Z",
+   "updated_at": "2026-12-29T21:02Z"
+  },
+  {
    "id": "pisogen_arq",
    "version": "2026.1.1",
    "author": "Alfonso Rodríguez",
@@ -3406,14 +4505,45 @@
    "thumb": "planarq.webp"
   },
   {
+   "id": "plant_studio",
+   "version": "0.3.1",
+   "author": "moominot",
+   "author_url": "https://github.com/moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-plant-studio",
+   "download": "https://github.com/moominot/ingetrazo-plant-studio/releases/download/v0.3.1/plant_studio-0.3.1.zip",
+   "sha256": "5f56fda6e48d9279ed05a69243206fecee1a7c2aa84c9f4085cbd72e8221b1ad",
+   "ingetrazo": "0.6.6",
+   "tags": [
+    "architecture",
+    "rendering"
+   ],
+   "screenshot": "plant_studio.webp",
+   "name": {
+    "es": "Plant Studio",
+    "en": "Plant Studio",
+    "pt": "Plant Studio"
+   },
+   "summary": {
+    "es": "Plantas de jardín ligeras y esquemáticas: matas, trepadoras que cubren una pared dibujada, cactus y árboles mediterráneos, con 34 predefinidos y un límite de triángulos. No pretenden ser fieles a la realidad.",
+    "en": "Light, schematic garden plants: shrubs, climbers that cover a drawn wall, cacti and Mediterranean trees, with 34 presets and a triangle limit. They do not aim to be true to life.",
+    "pt": "Plantas de jardim leves e esquemáticas: arbustos, trepadeiras que cobrem uma parede desenhada, cactos e árvores mediterrâneas, com 34 predefinições e um limite de triângulos. Não pretendem ser fiéis à realidade."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-24T23:21Z",
+   "updated_at": "2026-12-24T23:21Z",
+   "screenshot_sha": "1e906e283b0c4a56",
+   "thumb": "plant_studio.webp"
+  },
+  {
    "id": "floor_plan",
-   "version": "1.3",
+   "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38e340bd830c91416a9203d6e6fe4e43131c53e0/plugins/3D_Eddys/ed3d_floor_plan.py",
-   "sha256": "6b71438f88ef7e10e82e344209c7509f4df16036e2a7870d9b202d885b5531df",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/467587a91c954d4eaa9f76ebcdab350e99c02fec/plugins/3D_Eddys/ed3d_floor_plan.py",
+   "sha256": "05aaf5c419d645fa6becf532edd740b16baa7ce9b57aa4d7bf7fcad5369bb228",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
@@ -3432,9 +4562,35 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:32Z",
-   "updated_at": "2026-11-25T21:14Z",
+   "updated_at": "2026-12-16T16:04Z",
    "screenshot_sha": "92a5897b5c620f42",
    "thumb": "floor_plan.webp"
+  },
+  {
+   "id": "face_properties",
+   "version": "0.1",
+   "author": "jorge y gpt",
+   "license": "MIT",
+   "repository": "https://github.com/j-or-ge/ingetrazo-face-properties",
+   "download": "https://raw.githubusercontent.com/j-or-ge/ingetrazo-face-properties/v0.1/face_properties.py",
+   "sha256": "e5c0819b074ff40e55da20e0c279549158670c6038bb0efccbacd8faeb65fb61",
+   "ingetrazo": "0.6.4.2",
+   "tags": [
+    "structures"
+   ],
+   "name": {
+    "es": "Propiedades de una sección",
+    "en": "Face properties",
+    "pt": "Propriedades da face"
+   },
+   "summary": {
+    "es": "Calcula el centroide, los momentos de inercia, los módulos resistentes, los radios de giro, etc., de la cara seleccionada.",
+    "en": "Calculates centroid, moments of inertia, section moduli, radii of gyration, ... of selected face.",
+    "pt": "Calcula o centroide, os momentos de inércia, os módulos de resistência, os raios de giração, etc., da face selecionada.."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-20T05:05Z",
+   "updated_at": "2026-12-20T05:05Z"
   },
   {
    "id": "proxy_tool",
@@ -3468,14 +4624,44 @@
    "thumb": "proxy_tool.webp"
   },
   {
-   "id": "period_doors",
-   "version": "1.10",
+   "id": "bridges_arches",
+   "version": "1.48",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/8401a0927e397fcff04b5b6f4bafc0c19a5d2cde/plugins/3D_Eddys/ed3d_period_doors.py",
-   "sha256": "35c603d58cf7d13167bf0182d8a12ee46398a062d3e62f6b67d7c62a367b3ddf",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/1adb5013e418c52c03912196f6f8c40c2f0bb849/plugins/3D_Eddys/ed3d_bridges_arches.py",
+   "sha256": "cdc330459bd64180b968d5525868f0e8aff9ac77f806fa705c9d82102e064dd3",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture"
+   ],
+   "screenshot": "bridges_arches.webp",
+   "name": {
+    "es": "Puentes y arcos 3D",
+    "en": "3D Bridges & Arches",
+    "pt": "Pontes e arcos 3D"
+   },
+   "summary": {
+    "es": "Puentes de arco, viaductos y puentes de acero. El modo Simple es una sola página; el Experto lo tiene todo: siete arcos, pendientes, curvas reales, refugios, enjutas abiertas, arcos cegados. Piezas planas para imprimir.",
+    "en": "Arch bridges, viaducts and steel bridges. Simple mode is one page; Expert has the lot: seven arch shapes, slopes, true curves, refuges, open spandrels, infilled arches. Every piece laid flat to print.",
+    "pt": "Pontes em arco, viadutos e pontes de aço. O modo Simples é uma só página; o Avançado tem tudo: sete arcos, rampas, curvas reais, refúgios, tímpanos abertos, arcos tapados. Peças planas para imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-29T09:29Z",
+   "updated_at": "2026-12-28T21:41Z",
+   "screenshot_sha": "f0d99573bf80e88c",
+   "thumb": "bridges_arches.webp"
+  },
+  {
+   "id": "period_doors",
+   "version": "1.14",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_period_doors.py",
+   "sha256": "cf692344a40b39a51dcc4d97f7f52f428bd6f151d19522d917ef5ff9f7c9afb6",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -3493,8 +4679,8 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-22T21:27Z",
-   "screenshot_sha": "2401c4f4d6dd44ab",
+   "updated_at": "2026-12-12T04:23Z",
+   "screenshot_sha": "88767e60c64894c4",
    "thumb": "period_doors.webp"
   },
   {
@@ -3529,51 +4715,44 @@
    "thumb": "rounded_snap_points.webp"
   },
   {
-   "id": "portico_nave",
-   "version": "1.2",
-   "author": "José María Martín García-Donas (Donas Ingenieros)",
-   "author_url": "https://github.com/donasingenieros-stack",
+   "id": "ed3d_round_bevel",
+   "version": "1.1",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
-   "repository": "https://github.com/donasingenieros-stack/ingetrazo-portico-nave",
-   "download": "https://raw.githubusercontent.com/donasingenieros-stack/ingetrazo-portico-nave/1.2/portico_nave.py",
-   "sha256": "5a1271df426588ef66bb7d1595ecfda661184b1efe9880bb18d38011c14c2d6b",
-   "ingetrazo": "0.6.2.1",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_round_bevel.py",
+   "sha256": "53e591d29ac9c9688a55dbaa25069bd67fe8f8a1fc98e6d802906e8ea2594fef",
+   "ingetrazo": "0.5.11",
    "tags": [
-    "structures",
-    "bim",
-    "architecture"
+    "drawing"
    ],
-   "screenshot": "portico_nave.webp",
+   "screenshot": "ed3d_round_bevel.webp",
    "name": {
-    "es": "Pórtico de nave",
-    "en": "Portal-frame shed",
-    "pt": "Pórtico de galpão"
+    "es": "Redondear y biselar 3D",
+    "en": "3D Round & Bevel",
+    "pt": "Arredondar e chanfrar 3D"
    },
    "summary": {
-    "es": "Nave de pórticos metálicos a dos aguas, paramétrica y editable: perfiles IPE/HEA/HEB, cruces de San Andrés, fachadas de paneles, correas, canalón y puente grúa, con clases BIM y medición de acero.",
-    "en": "Parametric, editable gable portal-frame steel shed: IPE/HEA/HEB sections, cross bracing, panel walls, purlins, gutter and crane runway, with BIM classes and a steel take-off.",
-    "pt": "Galpão de pórticos metálicos de duas águas, paramétrico e editável: perfis IPE/HEA/HEB, contraventamento em X, fachadas de painéis, terças, calha e ponte rolante, com classes BIM e quantitativo de aço."
-   },
-   "description": {
-    "es": "Extensiones ▸ Pórtico de nave ▸ Nueva nave… abre un cuadro de parámetros por pestañas: luz, altura de alero en cada fachada (con aleros distintos la cumbrera se desplaza), pendiente, número de pórticos y separación; perfiles IPE, HEA y HEB para pilares y dinteles, con dintel distinto opcional en los pórticos extremos; pilar que sobrepasa el dintel y dintel contra el ala interior del pilar; cartelas de alero y de cumbrera; correas C o Z conformadas, o IPE; canalón en U sobre el dintel; puente grúa opcional con ménsulas y viga carril; cruces de San Andrés en redondo, en cubierta y fachadas laterales; y fachadas de paneles de hormigón en las cuatro fachadas, con altura de fachada y de placa propias, perfil U (UPE o UPN) en las esquinas de los piñones y perfiles intermedios. Avisa de interferencias. Los pórticos y sus piezas son componentes con etiquetas y clase IFC. Los parámetros se guardan en la nave (.igz): Editar nave… la regenera en su sitio en un solo paso de deshacer, y Medición de acero… da los pesos por elemento y los paneles por fachada, copiables a Excel. Interfaz en español e inglés.",
-    "en": "Extensions ▸ Pórtico de nave ▸ New shed… opens a tabbed dialog: span, eaves height on each side (with different eaves the ridge shifts), roof pitch, number of frames and spacing; IPE, HEA and HEB sections for columns and rafters, with an optional different rafter in the end frames; columns rising above the rafter, which butts against the inner column flange; eaves and ridge haunches; cold-formed C or Z purlins, or IPE; U gutter resting on the rafter; optional crane runway with brackets and runway beam; round-bar cross bracing in the roof and side walls; and concrete panel walls on all four sides, each with its own wall and panel height, channel (UPE or UPN) corner posts and intermediate posts on the gables. It warns about clashes. Frames and their parts are components with layers and IFC classes. Parameters live in the shed (.igz): Edit shed… rebuilds it in place as one undo step, and Steel take-off… gives weights per element and panels per wall, ready to paste into Excel. Spanish and English interface.",
-    "pt": "Extensões ▸ Pórtico de nave ▸ Nova nave… abre um diálogo com abas: vão, altura do beiral em cada fachada (com beirais diferentes a cumeeira se desloca), inclinação, número de pórticos e espaçamento; perfis IPE, HEA e HEB para pilares e vigas, com viga diferente opcional nos pórticos extremos; pilar que ultrapassa a viga e viga contra a aba interna do pilar; mísulas de beiral e de cumeeira; terças C ou Z conformadas, ou IPE; calha em U sobre a viga; ponte rolante opcional com consolos e viga de rolamento; contraventamento em X com barras redondas na cobertura e nas fachadas laterais; e fachadas de painéis de concreto nas quatro fachadas, cada uma com sua altura de fachada e de painel, perfis U (UPE ou UPN) nos cantos das empenas e perfis intermediários. Avisa sobre interferências. Pórticos e peças são componentes com camadas e classes IFC. Os parâmetros ficam na nave (.igz): Editar nave… a regenera no lugar em um só passo de desfazer, e Medición de acero… dá os pesos por elemento e os painéis por fachada, prontos para o Excel. Interface em espanhol e inglês."
+    "es": "Redondea, chaflana, hace media caña o moldura solo en las aristas que eliges, con un control de curva y Deshacer.",
+    "en": "Round over, chamfer, cove or mould just the edges you pick, with a curve slider and Undo.",
+    "pt": "Arredonda, chanfra, faz meia-cana ou moldura só nas arestas que escolhe, com controlo de curva e Desfazer."
    },
    "reviewed": false,
-   "added_at": "2026-11-22T23:40Z",
-   "updated_at": "2026-11-24T20:53Z",
-   "screenshot_sha": "f8532bd411d38cb3",
-   "thumb": "portico_nave.webp"
+   "added_at": "2026-12-06T20:31Z",
+   "updated_at": "2026-12-09T23:41Z",
+   "screenshot_sha": "9e6ec93f2ab46324",
+   "thumb": "ed3d_round_bevel.webp"
   },
   {
    "id": "render_studio",
-   "version": "0.28.1",
+   "version": "0.39.0",
    "author": "moominot",
    "author_url": "https://github.com/moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio",
-   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.28.1/render_studio-0.28.1.zip",
-   "sha256": "2b8455fb8d658991ad5c39a55e79381054f829da63f74090a45277133647baf9",
+   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.39.0/render_studio-0.39.0.zip",
+   "sha256": "245414a4957945ee120c341fee9ad12785c37b8525c6e0df447ec0840a918cd0",
    "ingetrazo": "0.6.2.1",
    "tags": [
     "rendering",
@@ -3586,18 +4765,84 @@
     "pt": "Render Studio"
    },
    "summary": {
-    "es": "Renders fotográficos: aspectos, estilos (blanco, maqueta, lux, boceto, acuarela), panorámicas planas y 360°, cielo, suelo y horizonte, editores de luces y materiales, vista previa en vivo, escenas en lote; PNG a EXR.",
-    "en": "Photographic renders: looks, styles (white, model, lux, sketch, watercolour), 360° and flat panoramas, sky, ground and horizon, lights and materials editors, live preview, scenes in bulk; PNG to EXR.",
-    "pt": "Renders fotográficos: aspetos, estilos (branco, maquete, lux, esboço, aguarela), panorâmicas planas e 360°, céu, chão e horizonte, editores de luzes e materiais, prévia ao vivo, cenas em lote; PNG a EXR."
+    "es": "La potencia de Blender con la sencillez de IngeTrazo: imágenes impresionantes en 3 clics y navegación fotorrealista en vivo. Ambientes, estilos, secciones y panorámicas 360°.",
+    "en": "The power of Blender with the simplicity of IngeTrazo: stunning images in 3 clicks and live photorealistic navigation. Light presets, styles, sections and 360° panoramas.",
+    "pt": "O poder do Blender com a simplicidade do IngeTrazo: imagens impressionantes em 3 cliques e navegação fotorrealista ao vivo. Ambientes, estilos, cortes e panoramas 360°."
    },
    "description": {
-    "en": "Drives the Blender that IngeTrazo's Render tab already uses, with IngeTrazo's own scene script plus a look on top. Looks: clear day, partly cloudy, golden hour, overcast, white model, interior (Cycles) and night. Each meters its exposure, with AgX, white balance, clouds, a sun coloured by its height and distance haze. Style: none, white, model (one material for everything), light (the lux each surface receives, in false colour with a scale), sketch (pencil lines on paper) and watercolour, each with fine outlines. Sky: date and hour sliders marked with the seasons and the photographers' hours, sun or moonlight, clouds and stars. Ground: a generated ground with the material of your choice (grass included), its radius and centre; Horizon: distant mountains, hills, forest or city. A 360° image can be the background and light the scene. Lights and Materials open in windows of their own: point, spot, area and sun lights, IES profiles, lights on objects, a material editor with presets, types (glass, water, glowing, grass…), maps per setting and an instant cube preview; «Edit in Blender…» opens the whole scene (or one material) in Blender for experts and the changes come back. Sun by place and hour, a section plane that cuts the render with a flat or hatched cap, and an Output tab: a flat or 360° panorama, size, PNG, JPEG, 16-bit PNG/TIFF, OpenEXR, transparent sky, and the ticked scenes rendered in bulk. The preview window keeps a live view with a quality of its own (Fast, Normal, High); Render uses that same Blender scene when it can and retouches the final picture without rendering again. Proxies render as their full models; what is hidden in the drawing stays out of the render."
+    "en": "The power of Blender with the simplicity of IngeTrazo: make stunning images in 3 clicks, and move around a live photorealistic view. It drives the Blender that IngeTrazo's Render tab already uses, with IngeTrazo's own scene script plus a look on top. A panel of cards (Main, Style, Environment, Section, Output), and an Expert mode with every setting, a search box and an eye to choose what each page shows. Five light buttons (sunny, cloudy, golden hour, night, interior), each with its exposure metered, AgX and white balance, and a gallery of presets with thumbnails. Style: surface (real materials, one colour or material, none, light analysis in lux), outline and finish (sketch, watercolour, a paper or canvas texture), which combine. Environment: sun by place and date, clouds and stars; shadows as rendered, in a colour or hatched; a background that is the sky, a 360° panorama, a fixed picture, a plain colour or transparent; generated ground with any material (grass included), horizon and fog. Lights and materials open in windows of their own: point, spot, area and sun lights that are objects of the drawing, IES profiles from a file or from a data sheet's figures, a material editor with types (foliage, grass and woven fabric included) and one place for each map; both have an Expert page and a sample of the material or the light rendered by Blender, load from Blender files (.blend) and save to the Render Studio Library. The Library's walking people walk in a video. Section: the section plane or section box cuts the render, with a cap from the drawing's textures, a flat colour or a hatching, and its outline. Output: flat or 360° panorama, two-point perspective, size, PNG, JPEG, 16-bit PNG or TIFF, OpenEXR, and the ticked scenes in bulk. A toolbar and a live preview window where the mouse moves the camera; Automatic engine (Cycles with a graphics card, else EEVEE). Proxies render as their full models; what is hidden stays out of the render."
    },
    "reviewed": false,
    "added_at": "2026-11-22T23:34Z",
-   "updated_at": "2026-11-24T19:09Z",
-   "screenshot_sha": "04cec332d0a8a40b",
+   "updated_at": "2026-12-24T11:14Z",
+   "screenshot_sha": "c58f5d43a76ac65f",
    "thumb": "render_studio.webp"
+  },
+  {
+   "id": "visita_virtual",
+   "version": "0.6.1",
+   "author": "moominot",
+   "author_url": "https://github.com/moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-render-studio-tour",
+   "download": "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.6.1/render_studio_360_tour-0.6.1.zip",
+   "sha256": "adefdb2aa4c1e13960155f635b8542339648dae149f49db7e5317bc8eaed7d52",
+   "ingetrazo": "0.6.2.1",
+   "screenshot": "visita_virtual.webp",
+   "tags": [
+    "rendering",
+    "architecture"
+   ],
+   "name": {
+    "es": "Render Studio 360 Tour",
+    "en": "Render Studio 360 Tour",
+    "pt": "Render Studio 360 Tour"
+   },
+   "summary": {
+    "es": "Marca puntos de vista: Render Studio hace panorámicas 360° y se exporta una visita virtual en un solo HTML, con planos, enlaces, interruptores (luces, mobiliario, hora) y etiquetas con vídeos. Giroscopio y Cardboard. Requiere Render Studio.",
+    "en": "Mark viewpoints on the model: Render Studio renders 360° panoramas and you export a virtual tour as one HTML file, with maps, links, switches (lights, furniture, hour) and labels with videos. Gyroscope and Cardboard. Needs Render Studio.",
+    "pt": "Marque pontos de vista: o Render Studio gera panoramas 360° e exporta-se uma visita virtual num único HTML, com plantas, ligações, interruptores (luzes, mobiliário, hora) e etiquetas com vídeos. Giroscópio e Cardboard. Requer Render Studio."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-18T16:35Z",
+   "updated_at": "2026-12-24T17:49Z",
+   "screenshot_sha": "8650aa9cb4d5aed2",
+   "thumb": "visita_virtual.webp"
+  },
+  {
+   "id": "asset_manager",
+   "version": "0.10.0",
+   "author": "moominot",
+   "author_url": "https://github.com/moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-asset-library",
+   "download": "https://github.com/moominot/ingetrazo-asset-library/releases/download/v0.10.0/asset_manager-0.10.0.zip",
+   "sha256": "8ff44e3ff4beb20768236d0f3d6fb19fa07ff5004dadcd97a06f0a483d1f6c05",
+   "ingetrazo": "0.6.2.1",
+   "tags": [
+    "productivity",
+    "architecture",
+    "rendering"
+   ],
+   "screenshot": "asset_manager.webp",
+   "name": {
+    "es": "Render Studio Library",
+    "en": "Render Studio Library",
+    "pt": "Render Studio Library"
+   },
+   "summary": {
+    "es": "Un buen compañero de Render Studio: modelos, materiales, fondos 360° y luces del dibujo, de tu catálogo (con categorías) y de Poly Haven y ambientCG, gratis; guardar, exportar y proxies.",
+    "en": "A good companion of Render Studio: models, materials, 360° backgrounds and lights from the drawing, your catalog (with categories) and the free Poly Haven and ambientCG; save, export and proxies.",
+    "pt": "Um bom companheiro do Render Studio: modelos, materiais, fundos 360° e luzes do desenho, do seu catálogo (com categorias) e do Poly Haven e ambientCG, grátis; salvar, exportar e proxies."
+   },
+   "description": {
+    "en": "A good companion of Render Studio: the models, materials, backgrounds and lights to render with, in one place (it works on its own too). A tray tab with four pages, Models, Materials, Backgrounds and Lights (this one needs Render Studio 0.38.0 or later), each with a source box: the drawing, your catalog or one of its folders, or the CC0 assets of Poly Haven and ambientCG; the Models page also has light, posed people and animals, some of which walk in a video. Categories (any number per item) with a filter; online assets bring theirs. Insert by button, double-click or dragging: a model follows the cursor, a material loads the paint bucket, a background becomes Render Studio's 360° background. Save to catalog keeps a material of the drawing (as IngeTrazo's .igmat when it can), a component (as an .igz) or an online asset; Export writes an item as files of its own. File… inserts a file of the computer without adding it to the catalog. The catalog reads .igz, .skp, .gltf, .glb (Draco too), .obj, .dae, .stl, .dxf and .dwg models (also inside .zip files), material sets downloaded from any site, .igmat, .skm, .pbr.json and .rsmat materials, and .hdr, .exr and 360° .jpg or .png backgrounds; lights are kept as .iglight files, with their IES profile inside; each folder can be kept to one kind of thing; folders are watched in real time or read again with Update. On the drawing's components, from the right-click menu: select all, replace all, edit, or mark as a stand-in (translucent, left out of the render). Proxies: Insert as proxy puts in a light envelope while the full model is kept in an .igz next to the drawing; right-click: Make proxy, Show original, Show proxy, Open original in a new tab. A .skp keeps its components and dynamic data (with IngeTrazo 0.6.5 or later). Requests only reach each site's own servers over https; downloads are checked, cached and reused."
+   },
+   "reviewed": false,
+   "added_at": "2026-11-22T00:04Z",
+   "updated_at": "2026-12-22T18:06Z",
+   "screenshot_sha": "5725313476521111",
+   "thumb": "asset_manager.webp"
   },
   {
    "id": "comfyui_renderer",
@@ -3631,6 +4876,36 @@
    "thumb": "comfyui_renderer.webp"
   },
   {
+   "id": "ed3d_resegment",
+   "version": "1.1",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_resegment.py",
+   "sha256": "7e8eed3b938622e1b57eff2f481b34522c3f80011afe7492945100bbb5f15796",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing"
+   ],
+   "screenshot": "ed3d_resegment.webp",
+   "name": {
+    "es": "Resegmentar 3D",
+    "en": "3D Resegment",
+    "pt": "Ressegmentar 3D"
+   },
+   "summary": {
+    "es": "Cambia el número de lados de cilindros y arcos ya hechos, para círculos más redondos, con Deshacer.",
+    "en": "Change the number of sides on cylinders and arcs after they are made, for rounder circles, with Undo.",
+    "pt": "Altera o número de lados de cilindros e arcos já feitos, para círculos mais redondos, com Desfazer."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
+   "screenshot_sha": "dc6c25792e9d8186",
+   "thumb": "ed3d_resegment.webp"
+  },
+  {
    "id": "igz_rosco_lt",
    "version": "4.0.0",
    "author": "Pedro Eugenio Pagán",
@@ -3660,6 +4935,36 @@
    "updated_at": "2026-11-24T01:04Z",
    "screenshot_sha": "ef768d3d925ca716",
    "thumb": "igz_rosco_lt.webp"
+  },
+  {
+   "id": "igz_same_mat",
+   "version": "1.2.3",
+   "author": "MoonDragon",
+   "author_url": "https://github.com/MoonDragon-MD/",
+   "license": "MIT",
+   "repository": "https://github.com/MoonDragon-MD/IngeTrazo-same_mat",
+   "download": "https://raw.githubusercontent.com/MoonDragon-MD/IngeTrazo-same_mat/V.1/igz_same_mat.py",
+   "sha256": "5f2057d2f6a712683be634c5c80b36e7b4f8035af624ada4cfed6ac7d02889b6",
+   "ingetrazo": "0.5.9",
+   "tags": [
+    "rendering"
+   ],
+   "screenshot": "igz_same_mat.png",
+   "name": {
+    "es": "Same Mat",
+    "en": "Same Mat",
+    "pt": "Same Mat"
+   },
+   "summary": {
+    "es": "Selecciona y colorea las caras conectadas por el mismo material.",
+    "en": "Select and color the faces connected by the same material.",
+    "pt": "Selecione e pinte as faces conectadas pelo mesmo material."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:32Z",
+   "updated_at": "2026-12-06T20:32Z",
+   "screenshot_sha": "4cc406e5d964d69f",
+   "thumb": "igz_same_mat.webp"
   },
   {
    "id": "select_curve",
@@ -3721,6 +5026,68 @@
    "thumb": "path_select_tool.webp"
   },
   {
+   "id": "ed3d_signals",
+   "version": "1.1",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_signals.py",
+   "sha256": "8a082a7a67d15f542a22d2a717985211442e9b7cfdb8bcf870cfa7103f3773d2",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "architecture",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_signals.webp",
+   "name": {
+    "es": "Señales ferroviarias 3D",
+    "en": "3D Railway Signals",
+    "pt": "Sinais ferroviários 3D"
+   },
+   "summary": {
+    "es": "Señales de semáforo y luminosas (Reino Unido, EE. UU. y Alemania), pórticos, señales de maniobra, letreros de vía, palancas de cabina y canaletas de cables, con huecos para LED y brazos que se mueven, listas para imprimir.",
+    "en": "Semaphore and colour light signals (UK, USA and Germany), gantries, shunting signals, lineside signs, lever frames and cable troughing, with LED pockets and working arms, ready to print.",
+    "pt": "Sinais de semáforo e luminosos (Reino Unido, EUA e Alemanha), pórticos, sinais de manobra, placas de via, alavancas de cabine e calhas de cabos, com cavidades para LED e braços que se movem, prontos a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-09T23:55Z",
+   "updated_at": "2026-12-12T04:20Z",
+   "screenshot_sha": "8026a7e07e2a6cf3",
+   "thumb": "ed3d_signals.webp"
+  },
+  {
+   "id": "simetria",
+   "version": "1.3.0",
+   "author": "NoobDev",
+   "author_url": "https://github.com/FernandoSilvaC",
+   "license": "MIT",
+   "repository": "https://github.com/FernandoSilvaC/ingetrazo-simetria",
+   "download": "https://github.com/FernandoSilvaC/ingetrazo-simetria/releases/download/v1.3.0/Simetria_IngeTrazo_v1.3.0.zip",
+   "sha256": "3f63ecb6b75738b954c9c860989967d7a3bb89b81195ac95e79e495dcb0283e9",
+   "ingetrazo": "0.6.5",
+   "tags": [
+    "productivity",
+    "architecture"
+   ],
+   "screenshot": "simetria.webp",
+   "name": {
+    "pt": "Simetria",
+    "es": "Simetría",
+    "en": "Symmetry"
+   },
+   "summary": {
+    "pt": "Simetria ao vivo: arraste e gire o plano em tempo real (passo de rotação configurável), corte um lado e solde a costura. Funciona em geometria solta, grupos e componentes.",
+    "es": "Simetría en vivo: arrastra y gira el plano en tiempo real (paso de rotación configurable), corta un lado y suelda la costura. Funciona con geometría suelta, grupos y componentes.",
+    "en": "Live symmetry: drag and rotate the plane in real time (adjustable rotation step), slice one side and weld the seam. Works on loose geometry, groups and components."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-16T16:00Z",
+   "updated_at": "2026-12-18T16:35Z",
+   "screenshot_sha": "e99044431e51e543",
+   "thumb": "simetria.webp"
+  },
+  {
    "id": "weld_tool",
    "version": "1.3",
    "author": "Pesi (pesi3d.de)",
@@ -3754,13 +5121,13 @@
   },
   {
    "id": "stepexport",
-   "version": "0.6.0",
+   "version": "0.6.3",
    "author": "Nicolas Marc",
    "author_url": "https://github.com/nicolasmarc",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/nicolasmarc/ingetrazo-step",
-   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-step/ada0cb4929336c526455bd06d5d42748a533fcc0/dist/stepexport-0.6.0.zip",
-   "sha256": "ac6c26cea80ffdfd5bae7d1e6e2f7dc3a89ddfa3561d44dee46c08a6b5710c43",
+   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-step/da9b20c28d21aa0a6d78130b19899ad01ccb6fbc/dist/stepexport-0.6.3.zip",
+   "sha256": "aedf5552f101442b1c92de4c786eeb641b3f7f03970ff299ef53fdd116105ddd",
    "ingetrazo": "0.5.8",
    "tags": [
     "import-export",
@@ -3779,20 +5146,20 @@
    },
    "reviewed": false,
    "added_at": "2026-10-17T20:47Z",
-   "updated_at": "2026-11-22T00:03Z",
+   "updated_at": "2026-12-29T21:00Z",
    "screenshot_sha": "cf43810435ca09fa",
    "thumb": "stepexport-subd.webp"
   },
   {
    "id": "subdiv",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Nicolas Marc",
    "author_url": "https://github.com/nicolasmarc",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/nicolasmarc/ingetrazo-subdiv",
-   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-subdiv/v1.4/dist/subdiv-1.4.zip",
-   "sha256": "b18faccd1d6f5a4cb8f9a8cc89a483e361b506b479809595fece01d1d93cb8a2",
-   "ingetrazo": "0.5.7",
+   "download": "https://raw.githubusercontent.com/nicolasmarc/ingetrazo-subdiv/v1.5/dist/subdiv-1.5.zip",
+   "sha256": "3821738581305158e7c9ca725178b352e24ff0fdf76ff641a637b513e4d5969d",
+   "ingetrazo": "0.6.3",
    "tags": [
     "architecture",
     "drawing"
@@ -3804,30 +5171,31 @@
     "pt": "SubD (modelagem por subdivisão)"
    },
    "summary": {
-    "es": "Modela superficies lisas Catmull-Clark desde una jaula de control: crear, pliegues, dividir, puentear, loft, barrido y revolución con vista previa, simetría y conversión de grupos. Edición rápida.",
-    "en": "Model smooth Catmull-Clark surfaces from a control cage: create, creases, divide, bridge, loft, sweep and revolve with preview, symmetry and group conversion. Fast editing.",
-    "pt": "Modele superfícies lisas Catmull-Clark a partir de uma gaiola de controle: criar, vincos, dividir, ponte, loft, varredura e revolução com pré-visualização, simetria e conversão. Edição rápida."
+    "es": "Modela superficies lisas Catmull-Clark desde una jaula: bocetos que crean y guían piezas (extrusión, loft, barrido, revolución), cortes y booleanas, imágenes de referencia, importación OBJ/PLY/OFF, cebra. Fluido en modelos grandes.",
+    "en": "Model smooth Catmull-Clark surfaces from a cage: sketch curves that make and drive pieces (extrude, loft, sweep, revolve), cuts and booleans, reference images, OBJ/PLY/OFF import, zebra stripes. Fluid on large models.",
+    "pt": "Modele superfícies lisas Catmull-Clark a partir de uma gaiola: esboços que criam e guiam peças (extrusão, loft, varredura, revolução), cortes e booleanas, imagens de referência, importação OBJ/PLY/OFF, zebra. Fluido em modelos grandes."
    },
    "reviewed": false,
    "added_at": "2026-10-11T14:25Z",
-   "updated_at": "2026-11-22T00:03Z",
+   "updated_at": "2026-12-29T21:00Z",
    "screenshot_sha": "0cd263d0bf46dbe9",
    "thumb": "subdiv.webp"
   },
   {
    "id": "subframe",
-   "version": "1.5",
+   "version": "1.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/8401a0927e397fcff04b5b6f4bafc0c19a5d2cde/plugins/3D_Eddys/ed3d_subframe.py",
-   "sha256": "a968f43a32be5468f79c2cefe21c953ffbe3fa803c55b1eec742dcbc397dc2d7",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_subframe.py",
+   "sha256": "c5b1a5190234758a6ecfdee38302dea52317c8a68c5ba5cd7bca62c2bdeb6aff",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing",
     "fabrication"
    ],
+   "screenshot": "subframe.webp",
    "name": {
     "es": "Subestructura 3D",
     "en": "3D Subframe",
@@ -3840,7 +5208,9 @@
    },
    "reviewed": false,
    "added_at": "2026-11-16T05:31Z",
-   "updated_at": "2026-11-22T21:31Z"
+   "updated_at": "2026-12-12T04:27Z",
+   "screenshot_sha": "de8bb6c188ed4536",
+   "thumb": "subframe.webp"
   },
   {
    "id": "igz_solids",
@@ -3881,13 +5251,13 @@
   },
   {
    "id": "wood_planking",
-   "version": "1.3",
+   "version": "1.4",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_wood_planking.py",
-   "sha256": "98a20ca8812786adb4957aad6d85a6bdc478228b2d200b1d6cad05d8b9d9447b",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_wood_planking.py",
+   "sha256": "637b13194d399aaf2443fff7fd886fae67ec962f95187fa234dd45a2c171e91d",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -3906,8 +5276,8 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T20:55Z",
-   "screenshot_sha": "c125db265c9b3a0e",
+   "updated_at": "2026-12-09T23:43Z",
+   "screenshot_sha": "d85938cdeff2101d",
    "thumb": "wood_planking.webp"
   },
   {
@@ -3942,13 +5312,13 @@
   },
   {
    "id": "roof_tiles",
-   "version": "1.10",
+   "version": "2.8",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/38e340bd830c91416a9203d6e6fe4e43131c53e0/plugins/3D_Eddys/ed3d_roof_tiles.py",
-   "sha256": "90c1436e32aa88e743445482033ac929393cd83b56725153ec317f89b88afb23",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/17efb027fd5270703ca30dba0892d1258da8b110/plugins/3D_Eddys/ed3d_roof_tiles.py",
+   "sha256": "6e88fa46d8dda73ae4ed37b0490e67a0727a3861440571d414d549e0ff799fcf",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture",
@@ -3967,8 +5337,8 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-25T21:15Z",
-   "screenshot_sha": "1a915f3acb0354ca",
+   "updated_at": "2026-12-23T12:57Z",
+   "screenshot_sha": "8660e114b7ec7ed4",
    "thumb": "roof_tiles.webp"
   },
   {
@@ -4005,6 +5375,37 @@
    "thumb": "terraroad.webp"
   },
   {
+   "id": "ed3d_text_on_object",
+   "version": "1.1",
+   "author": "Phillip Edwards (Eddy)",
+   "author_url": "https://github.com/eddy-99",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_text_on_object.py",
+   "sha256": "1186510d2f32880a043b4cafb0413890268b8ce063509faa1799a127a719a0d1",
+   "ingetrazo": "0.5.11",
+   "tags": [
+    "drawing",
+    "fabrication"
+   ],
+   "screenshot": "ed3d_text_on_object.webp",
+   "name": {
+    "es": "Texto sobre objeto 3D",
+    "en": "3D Text on Object",
+    "pt": "Texto sobre objeto 3D"
+   },
+   "summary": {
+    "es": "Letras en relieve o grabadas sobre cualquier cara, con borde y fondo, listas para imprimir.",
+    "en": "Raised or cut-in lettering on any face, with a border and backing plate, ready to print.",
+    "pt": "Letras em relevo ou gravadas em qualquer face, com moldura e fundo, prontas a imprimir."
+   },
+   "reviewed": false,
+   "added_at": "2026-12-06T20:30Z",
+   "updated_at": "2026-12-09T23:41Z",
+   "screenshot_sha": "7247967c76f50321",
+   "thumb": "ed3d_text_on_object.webp"
+  },
+  {
    "id": "texture_library",
    "version": "1.0.0",
    "author": "aashishzharbade-arch",
@@ -4033,14 +5434,14 @@
   },
   {
    "id": "igz_toolkeeper",
-   "version": "1.0.0",
+   "version": "2.6.0",
    "author": "Pedro Eugenio Pagán",
    "author_url": "https://github.com/PedroE200",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/PedroE200/ingetrazo-toolkeeper",
-   "download": "https://github.com/PedroE200/ingetrazo-toolkeeper/releases/download/v1.0.0/Toolkeeper.zip",
-   "sha256": "5ec185fe84036b3a53e81cdf2d9d560519ca9ff5d0e7a9b7a101dc93149e8790",
-   "ingetrazo": "0.5.8",
+   "download": "https://github.com/PedroE200/ingetrazo-toolkeeper/releases/download/v2.6.0/Toolkeeper.zip",
+   "sha256": "aeb92cfaec96987b326c76444c0aaae5aee49b97483355f6ec31946bd691272c",
+   "ingetrazo": "0.6.3",
    "tags": [
     "productivity"
    ],
@@ -4051,25 +5452,25 @@
     "pt": "Toolkeeper"
    },
    "summary": {
-    "es": "Gestor de barras de herramientas: barras personalizadas arrastrando iconos, comandos personales (carpetas, webs, scripts), lista y edición de atajos, copias de seguridad e importar/exportar la configuración.",
-    "en": "Toolbar manager: custom toolbars built by dragging icons, personal commands (folders, links, scripts), a list and editor of all shortcuts, backups and import/export of the setup.",
-    "pt": "Gerenciador de barras de ferramentas: barras personalizadas arrastando ícones, comandos pessoais (pastas, links, scripts), lista e edição de atalhos, backups e importar/exportar a configuração."
+    "es": "Gestor de barras de herramientas: barras personalizadas arrastrando iconos, comandos personales (carpetas, webs, scripts), atajos, estados de las barras, conjuntos de extensiones y copias de seguridad.",
+    "en": "Toolbar manager: custom toolbars built by dragging icons, personal commands (folders, links, scripts), shortcuts, toolbar states, extension sets and backups.",
+    "pt": "Gerenciador de barras de ferramentas: barras personalizadas arrastando ícones, comandos pessoais (pastas, links, scripts), atalhos, estados das barras, conjuntos de extensões e backups."
    },
    "reviewed": false,
    "added_at": "2026-11-01T16:04Z",
-   "updated_at": "2026-11-01T16:04Z",
-   "screenshot_sha": "1ac19fe827e10739",
+   "updated_at": "2026-11-27T10:21Z",
+   "screenshot_sha": "ccbf5b30e400ab32",
    "thumb": "igz_toolkeeper.webp"
   },
   {
    "id": "topology_tool",
-   "version": "1.3",
+   "version": "1.3.1",
    "author": "Pesi (pesi3d.de)",
    "author_url": "https://github.com/PESI3D",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/PESI3D/ingetrazo-topology",
-   "download": "https://github.com/PESI3D/ingetrazo-topology/releases/download/v1.3/topology_tool_1.3.zip",
-   "sha256": "430f35acd672fc17ef133f977073b81747032441437466189c57bddd4872e8ec",
+   "download": "https://github.com/PESI3D/ingetrazo-topology/releases/download/v1.3.1/topology_tool_1.3.1.zip",
+   "sha256": "227ad0004f1ea087aef986931c3b36fab0d7efd922f1fdcba455fb66b9a27ab4",
    "ingetrazo": "0.5.8",
    "tags": [
     "terrain",
@@ -4089,19 +5490,19 @@
    },
    "reviewed": false,
    "added_at": "2026-10-04T05:08Z",
-   "updated_at": "2026-11-08T11:58Z",
+   "updated_at": "2026-11-29T09:29Z",
    "screenshot_sha": "8e41298622a27ae0",
    "thumb": "topology_tool.webp"
   },
   {
    "id": "loft",
-   "version": "1.1",
+   "version": "1.3",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_loft.py",
-   "sha256": "5d4a724e7a7f95ed4bc9dc2ac5778dd7250bfa3d1002e376bcc933d5070a9baa",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_loft.py",
+   "sha256": "33c7be3b372bf6606150def34ddd36d79758763dd7c1626152ea87e3e68742d0",
    "ingetrazo": "0.5.11",
    "tags": [
     "drawing"
@@ -4119,7 +5520,7 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T17:46Z",
-   "updated_at": "2026-11-19T20:47Z",
+   "updated_at": "2026-12-09T23:42Z",
    "screenshot_sha": "1c2b8135a4c74c5b",
    "thumb": "loft.webp"
   },
@@ -4155,13 +5556,13 @@
   },
   {
    "id": "soil_waste_pipes",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/24124eafe78aad60a4dfa87768cc1744cff7c5f4/plugins/3D_Eddys/ed3d_soil_waste_pipes.py",
-   "sha256": "b31b68e2fbbb25d3127da748d73518e0363e16fbd0198aeb19f75a05ffb881e8",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_soil_waste_pipes.py",
+   "sha256": "6f819044a3353c66ddb6905f73598939c512ca236c9f295efb31857bec3437c1",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4179,8 +5580,8 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-20T21:19Z",
-   "screenshot_sha": "617835f501dbc06e",
+   "updated_at": "2026-12-09T23:43Z",
+   "screenshot_sha": "f130ff30b0546ed9",
    "thumb": "soil_waste_pipes.webp"
   },
   {
@@ -4275,13 +5676,13 @@
   },
   {
    "id": "fences_gates",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/37e88b091ec60d8ad9060097229fb598b37f5cd4/plugins/3D_Eddys/ed3d_fences_gates.py",
-   "sha256": "36538da7dfd1f00fa67983f75cc885b0eb541814ab61c27a0b2003c58c7502f4",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_fences_gates.py",
+   "sha256": "549684866fa11e0feb322ba32a55720cf3ae4d449cbd0d46dfb6e623612a0723",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4299,19 +5700,19 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-19T20:44Z",
-   "screenshot_sha": "dc1254ffe4dc2be6",
+   "updated_at": "2026-12-09T23:42Z",
+   "screenshot_sha": "cf75b03f65d0d878",
    "thumb": "fences_gates.webp"
   },
   {
    "id": "period_windows",
-   "version": "1.9",
+   "version": "1.12",
    "author": "Phillip Edwards (Eddy)",
    "author_url": "https://github.com/eddy-99",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo",
-   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/8401a0927e397fcff04b5b6f4bafc0c19a5d2cde/plugins/3D_Eddys/ed3d_period_windows.py",
-   "sha256": "c5ee35e3a478a6ed5ec8f8991fe4d3dcf614379c43e374521da021449c75efa6",
+   "download": "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/a0701db516f0fc7155d792e4c70f65aa3ffa6214/plugins/3D_Eddys/ed3d_period_windows.py",
+   "sha256": "f786eb4317b5158809b2042698d2f52178f3c53e41abf18da9d83432b6ef4e7e",
    "ingetrazo": "0.5.11",
    "tags": [
     "architecture"
@@ -4329,8 +5730,8 @@
    },
    "reviewed": false,
    "added_at": "2026-11-01T14:54Z",
-   "updated_at": "2026-11-22T21:28Z",
-   "screenshot_sha": "05a5b4f3f10bcafe",
+   "updated_at": "2026-12-12T04:24Z",
+   "screenshot_sha": "3cce1d668916b7ce",
    "thumb": "period_windows.webp"
   },
   {

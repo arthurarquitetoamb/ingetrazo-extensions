@@ -1,0 +1,21 @@
+id = "signs"
+version = "1.1"
+author = "Phillip Edwards (Eddy)"
+author_url = "https://github.com/eddy-99"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/eddy-99/eddys-3d-plugins-ingetrazo"
+download = "https://raw.githubusercontent.com/eddy-99/eddys-3d-plugins-ingetrazo/2bb7268c219ed66d640786d141a3c68d13f72427/plugins/3D_Eddys/ed3d_signs.py"
+sha256 = "f4bdde2b5a21db98d987a4fbdc1a31fa89f409262e204fdcfabeddb3d3651b29"
+ingetrazo = "0.5.11"
+tags = ["architecture"]
+screenshot = "signs.webp"
+
+[name]
+es = "Carteles y letreros 3D"
+en = "3D Signs & Boards"
+pt = "Placas e letreiros 3D"
+
+[summary]
+es = "Letreros de nombre de estación, tótems y rótulos ferroviarios, placas esmaltadas y carteles con letras en relieve, en la pared o sobre postes, con farolas e imágenes en blanco y negro, listos para imprimir."
+en = "Station name boards, railway totems, roundels, enamel signs and posters with raised lettering, on a wall or on posts, with lamps and black and white pictures, ready to print."
+pt = "Placas de nome de estação, totens e rodelas ferroviárias, placas esmaltadas e cartazes com letras em relevo, na parede ou em postes, com candeeiros e imagens a preto e branco, prontos a imprimir."
